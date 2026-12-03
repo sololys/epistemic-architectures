@@ -783,7 +783,7 @@ Ombord på tråleren og inne i reaktoren på Jæren sitter fysiske sensorer som 
 * **Er tilstanden koherent ($R \le 0{,}001$, $\nabla h \cdot \Phi < 0$, $\max\vert{}\lambda_i\vert{} < 1$):** Reléet låser på **`5.00V LATCH`**. Drivstoffet flyter, append-only SHA-256 WAL-kreditten («WORM-kreditten», programvarekjede, ikke fysisk WORM) frigis, og obligasjonens kupongrente utbetales automatisk til rederiet.
 
 
-* **Er tilstanden inkoherent ($R > 0{,}001$ – noen jukser med utslippene, forfalsker alge-seedingen eller bryter den termodynamiske balansen):** Da faller **`0.00V GUILLOTINE`** på under **$50\text{ nanosekunder}$** (`03_KILL_ARKIV`). Kretsen kuttes tvert, reaktoren ombord låses permanent og forvandles til det spesifikasjonen nådeløst kaller en verdiløs **«Hot Brick»** i aktørens inventar, og hele den finansielle garantikontoen (*Escrow*) konfiskeres i samme klokkesyklus.
+* **Er tilstanden inkoherent ($R > 0{,}001$ – noen jukser med utslippene, forfalsker alge-seedingen eller bryter den termodynamiske balansen):** Da faller **`0.00V GUILLOTINE`** på under **$50\text{ nanosekunder}$** (`KILL_QUARANTINE`). Kretsen kuttes tvert, reaktoren ombord låses permanent og forvandles til det spesifikasjonen nådeløst kaller en verdiløs **«Hot Brick»** i aktørens inventar, og hele den finansielle garantikontoen (*Escrow*) konfiskeres i samme klokkesyklus.
 
 
 
