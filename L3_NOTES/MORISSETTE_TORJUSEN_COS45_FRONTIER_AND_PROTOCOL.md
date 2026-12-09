@@ -60,7 +60,7 @@ satisfies the exact first-order asymptotic limit
 $$\lim_{a \to \infty} a \, \chi_{a-2, 2}(a) = C = \frac{2\sqrt{18 + 15\pi^2}}{9} \approx 2.863513045852925.$$
 
 > **Important Distinction (`Limit` vs. `Remainder Expansion`, per Louis Morissette's Audit):**
-> - The first-order limit $\lim_{a \to \infty} a \, \chi_{a-2, 2}(a) = C$ follows from termwise convergence plus the uniform $a$-independent summable majorant via Tannery's theorem (`[Demonstrated]`).
+> - The first-order limit $\lim_{a \to \infty} a \, \chi_{a-2, 2}(a) = C$ follows from termwise convergence plus the uniform $a\text{-independent}$ summable majorant via Tannery's theorem (`[Demonstrated]`).
 > - The stronger asymptotic expansion $\chi_{a-2, 2}(a) = \frac{C}{a} + \mathcal{O}(a^{-2})$ requires supplementary second-order remainder control on $\sum_{j=3}^{a} \left(T_{i,j}(a) - T_{i,j}(\infty)\right) = \mathcal{O}(a^{-1})$ and is therefore maintained distinctly as a **`[Numerical Observation / Conjecture under Remainder Audit]`** confirmed empirically by first- and second-order Richardson extrapolation in Table 1 (`test_03`).
 
 #### Step-by-Step Derivation (Separated by Status)
@@ -92,7 +92,7 @@ $$\lim_{a \to \infty} a \, \chi_{a-2, 2}(a) = C = \frac{2\sqrt{18 + 15\pi^2}}{9}
    $$T_{i,j}(a) := a^2 \frac{|u_j^\top E u_i|^2}{(\Lambda_i - \Lambda_j)^2} = \begin{cases} 0, & \text{if } j \not\equiv i \pmod 2, \\[6pt] \displaystyle a^2 \frac{4 u_i(1)^2 u_j(1)^2}{(\Lambda_i - \Lambda_j)^2}, & \text{if } j \equiv i \pmod 2. \end{cases}$$
    For fixed $i \in \{1, 2\}$ and fixed $j \ge 3$ with $j \equiv i \pmod 2$, substituting the fixed-mode asymptotics from Step 2 yields the pointwise limit:
    $$\lim_{a \to \infty} T_{i,j}(a) = \frac{4 \left(8 i^2 \pi^2\right) \left(8 j^2 \pi^2\right)}{\left(6\pi^2 (j^2 - i^2)\right)^2} = \frac{64}{9} \frac{i^2 j^2}{(j^2 - i^2)^2}.$$
-   To rigorously justify interchanging $\lim_{a \to \infty}$ with $\sum_{j=3}^{a}$, we prove an **analytic, $a$-independent summable majorant** valid across the entire index range $a \ge 8$, $i \in \{1, 2\}$, and $3 \le j \le a$:
+   To rigorously justify interchanging $\lim_{a \to \infty}$ with $\sum_{j=3}^{a}$, we prove an **analytic, $a\text{-independent}$ summable majorant** valid across the entire index range $a \ge 8$, $i \in \{1, 2\}$, and $3 \le j \le a$:
    - **Step 3a (Exact KMS Secular Equations, Phase Derivative Bound, and Normalization Identity):** At $\rho = 1/2$, the eigenvectors $u_k(n) = A_k \sin(n\theta_k + \phi_k)$ satisfy $\tan\phi_k = \frac{\sin\theta_k}{2 - \cos\theta_k} > 0$ on $(0, \pi)$ and quantization $g(\theta_k) := (a+1)\theta_k + 2\phi(\theta_k) = k\pi$, with $\Lambda_k = \frac{3}{5 - 4\cos\theta_k}$ and $u_k(1)^2 = \frac{4 A_k^2 \sin^2\theta_k}{5 - 4\cos\theta_k}$. Differentiating $\phi(\theta) = \arctan\left(\frac{\sin\theta}{2-\cos\theta}\right)$ gives
      $$\phi'(\theta) = \frac{2\cos\theta - 1}{5 - 4\cos\theta} = \frac{3}{2(5 - 4\cos\theta)} - \frac{1}{2} \in \left[-\frac{1}{3}, \, 1\right] \qquad \forall \theta \in [0, \pi],$$
      attaining its maximum $\phi'(0) = +1$ at $\theta = 0$ and its minimum $\phi'(\pi) = -\frac{1}{3}$ at $\theta = \pi$. Summing $\sin^2(n\theta_k + \phi_k)$ from $n=1$ to $a$ gives the exact normalization identity (`test_05`):
@@ -108,7 +108,7 @@ $$\lim_{a \to \infty} a \, \chi_{a-2, 2}(a) = C = \frac{2\sqrt{18 + 15\pi^2}}{9}
    - **Step 3d (Mean Value Theorem on Wavenumber Spacing and Jordan's Inequality):** Since $-\frac{1}{3} \le \phi'(\theta) \le 1$ on $[0, \pi]$, the quantization function $g(\theta) = (a+1)\theta + 2\phi(\theta)$ satisfies $a + \frac{1}{3} \le g'(\theta) \le a + 3$ everywhere on $[0, \pi]$. By the Mean Value Theorem, $(j - i)\pi = g(\theta_j) - g(\theta_i) \le (a + 3)(\theta_j - \theta_i)$. Applying Jordan's inequality $\sin x \ge \frac{2}{\pi} x$ to $x = \frac{\theta_j - \theta_i}{2} \in (0, \pi/2)$ gives:
      $$\sin\left(\frac{\theta_j - \theta_i}{2}\right) \ge \frac{\theta_j - \theta_i}{\pi} \ge \frac{j - i}{a + 3}.$$
      Simultaneously, since $\phi(\theta_i) > 0$, $\theta_i = \frac{i\pi - 2\phi(\theta_i)}{a+1} < \frac{i\pi}{a+1} \le \frac{2\pi}{9}$ (for $i \in \{1, 2\}$, $a \ge 8$), so $\tan(\theta_i/2) \le \frac{\tan(\pi/9)}{\pi/9} \frac{i\pi}{2(a+1)} < 1.65 \frac{i}{a+1}$.
-   - **Step 3e (Summable $a$-Independent Majorant and Tail Bound):** Combining Steps 3a–3d, the $(a+1)^{-2}$ factor in $\tan^2(\theta_i/2)$ cancels $(a + 3)^2$ in $\sin^{-2}\left(\frac{\theta_j - \theta_i}{2}\right)$ (with $\frac{a + 3}{a + 1} \le \frac{11}{9}$ for $a \ge 8$), yielding the analytical bound valid for all $a \ge 8$, $i \in \{1, 2\}$, and $3 \le j \le a$:
+   - **Step 3e (Summable $a\text{-Independent}$ Majorant and Tail Bound):** Combining Steps 3a–3d, the $(a+1)^{-2}$ factor in $\tan^2(\theta_i/2)$ cancels $(a + 3)^2$ in $\sin^{-2}\left(\frac{\theta_j - \theta_i}{2}\right)$ (with $\frac{a + 3}{a + 1} \le \frac{11}{9}$ for $a \ge 8$), yielding the analytical bound valid for all $a \ge 8$, $i \in \{1, 2\}$, and $3 \le j \le a$:
      $$0 \le T_{i,j}(a) \le \mathbf{1}_{j \equiv i \pmod 2} \frac{C_{\max} \, i^2}{(j - i)^2} \in \ell^1(\mathbb{N}_{j \ge 3})$$
      (and tightened to $T_{i,j}(a) \le M_{i,j} = \mathbf{1}_{j \equiv i \pmod 2} \frac{32 i^2 j^2}{(j^2 - i^2)^2}$, verified across all $a \in \{16, 32, 64, 128, 256\}$ in `test_04`). The tail beyond any cutoff $M \ge 3$ is bounded uniformly in $a$:
      $$R_M(a) := \sum_{j=M+1}^{a} T_{i,j}(a) \le \sum_{j=M+1}^{\infty} \frac{C_{\max} i^2}{(j - i)^2} \le \frac{C_{\max} i^2}{M - i} \xrightarrow[M \to \infty]{} 0 \quad \text{uniformly in } a.$$
@@ -314,7 +314,7 @@ Når det skalerte leddet $T_{i,j}(a) := a^2 \vert{}u_j^T E u_i\vert{}^2 / (\Lamb
 
 $$T_{i,j}(a) = \mathbf{1}_{j \equiv i \pmod 2} \frac{4 (a A_i^2)(a A_j^2) \sin^2\theta_i \sin^2\theta_j (5 - 4\cos\theta_i)(5 - 4\cos\theta_j)}{9 (\cos\theta_i - \cos\theta_j)^2}$$
 
-Mot den øvre spektralranden $\theta_j \to \pi$ dør telleren ut via $\sin^2\theta_j \to 0$, mens nevneren $(\cos\theta_i - \cos\theta_j)$ holdes strengt adskilt fra null. Over hele spekteret $3 \le j \le a$ tvinger halvvinkelreduksjonen og Jordans ulikhet på $\cos\theta_i - \cos\theta_j = 2\sin\left(\frac{\theta_j - \theta_i}{2}\right)\sin\left(\frac{\theta_j + \theta_i}{2}\right)$ frem en uniform, $a$-uavhengig majorant:
+Mot den øvre spektralranden $\theta_j \to \pi$ dør telleren ut via $\sin^2\theta_j \to 0$, mens nevneren $(\cos\theta_i - \cos\theta_j)$ holdes strengt adskilt fra null. Over hele spekteret $3 \le j \le a$ tvinger halvvinkelreduksjonen og Jordans ulikhet på $\cos\theta_i - \cos\theta_j = 2\sin\left(\frac{\theta_j - \theta_i}{2}\right)\sin\left(\frac{\theta_j + \theta_i}{2}\right)$ frem en uniform, $a\text{-uavhengig}$ majorant:
 
 $$0 \le T_{i,j}(a) \le M_{i,j} := \mathbf{1}_{j \equiv i \pmod 2} \frac{32 i^2 j^2}{(j^2 - i^2)^2} \quad \forall a \ge 8, \; \forall j \in \{3, \dots, a\}$$
 

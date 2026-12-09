@@ -16,7 +16,7 @@
 
 ## 1. Eksistens av Nash Equilibrium: Pure vs. Mixed Strategies
 
-Kakutanis Fixed-Point Theorem (FPT) gir eksistens av et fikspunkt i spillets *Best-Response Correspondence* $B: S \rightrightarrows S$, hvor $S = \prod_{i=1}^N S_i$ utgjør det samlede strategisettet i et $N$-spiller non-kooperativt spill:
+Kakutanis Fixed-Point Theorem (FPT) gir eksistens av et fikspunkt i spillets *Best-Response Correspondence* $B: S \rightrightarrows S$, hvor $S = \prod_{i=1}^N S_i$ utgjør det samlede strategisettet i et $N\text{-spiller}$ non-kooperativt spill:
 
 $$\Gamma = \left(N, \{S_i\}_{i \in N}, \{u_i\}_{i \in N}\right)$$
 
@@ -48,7 +48,7 @@ $$\boxed{u_i(s_i^*, s_{-i}^*) \ge u_i(s_i, s_{-i}^*), \quad \forall s_i \in S_i}
 
 ## 2. PDE-Struktur i Nashs Isometriske Embedding Teoremer
 
-Nashs embedding-teoremer – spesielt for $C^1$ (1954, Kuiper-utvidelse) og $C^k$ ($3 \le k \le \infty$, 1956) regularitet – omhandler eksistensen av en isometrisk embedding $f: M^m \to \mathbb{R}^q$ for en $m$-dimensjonal Riemannsk manifold $(M, g)$ inn i et Euklidisk rom $\mathbb{R}^q$.
+Nashs embedding-teoremer – spesielt for $C^1$ (1954, Kuiper-utvidelse) og $C^k$ ($3 \le k \le \infty$, 1956) regularitet – omhandler eksistensen av en isometrisk embedding $f: M^m \to \mathbb{R}^q$ for en $m\text{-dimensjonal}$ Riemannsk manifold $(M, g)$ inn i et Euklidisk rom $\mathbb{R}^q$.
 
 ### Governing Equations og Degeneracy
 Embeddingen er definert av det overbestemte, kvasilineære systemet av partielle differensialligninger (PDE) som relaterer den indre metrikken $g$ til den Euklidiske metrikken $\delta_{ab}$ via pull-back:
@@ -96,7 +96,7 @@ Kontrasten mellom Nashs to hovedverker markerer overgangen fra finitt-dimensjona
 | **Løsningsrommets Natur** | Finitt-dimensjonalt: $S \subset \mathbb{R}^N$. Diskrete spektrum av likevektspunkter $s^*$. | Uendelig-dimensjonalt: Funksjonsrom (Banach- eller Fréchet-rom $C^k(M)$). Kontinuerlig funksjonsmanifold $f$. |
 | **Eksistensmetode** | Topologisk: Kakutani's FPT på korrespondanse. Krever kompakthet og konveksitet. | Analytisk/Iterativt: Nash-Moser iterasjon med Tame Estimates og spektral glatting. |
 | **Governing Equations** | Algebraisk fikspunkt: $\mathbf{s}^* \in B(\mathbf{s}^*)$. Ingen derivater. | Kvasilineære PDE-er: $g_{ij} = \langle \partial_i f, \partial_j f \rangle$ (eller parabolske: $\partial_t u = \Delta u + F(u, \nabla u)$). |
-| **Betingelser** | Ingen rand-/initialbetingelser, kun strukturelle krav til strategisett $S$ og nytte $u_i$. | Essensielle rand- og initialbetingelser (glathetsklasse på metrikk, $C^k$-kompatibilitet). |
+| **Betingelser** | Ingen rand-/initialbetingelser, kun strukturelle krav til strategisett $S$ og nytte $u_i$. | Essensielle rand- og initialbetingelser (glathetsklasse på metrikk, $C^k\text{-kompatibilitet}$). |
 | **Variasjonskalkulus** | Sjelden: Spill er generelt ikke gradienter av globale potensialfunksjoner (utenom eksakte potensialspill). | Sentralt: Variasjonsprinsipper (Dirichlet-energi, krumningstensorer) for eksistens og regularitet. |
 
 Topologisk sett eksisterer NE-fikspunktet i en kompakt delmengde av $\mathbb{R}^N$, hvor Kakutani garanterer eksistens så lenge korrespondansen er øvre semikontinuerlig med konvekse verdier. Nash-Moser opererer derimot i et territorium hvor lineær inversjon feiler fundamentalt; eksistens er her en overlevelsesprosess drevet av metrisk innstramming.

@@ -43,8 +43,8 @@ $$\mathbf{\Phi \xrightarrow{\quad \Pi_K \quad} \Omega \xrightarrow{\quad W \quad
 
 Decentralized ammonia synthesis—"nitrogen sovereignty"—is the essential Layer 1 of systemic resilience:
 
-* **Molekylær Arkitektur:** $[\text{Fe}_7\text{MoS}_9\text{C}]$-klyngekjerne i stiv $[\text{P-N-P}]$-pincerligand. Sekundær amin $2.8\text{ \AA}$ over $\text{N}_2$-bindingslommen.
-* **Proton-Koplet Elektronoverføring (PCET):** Senker $\text{TS}_1$-barrieren fra $28.5 \to 11.2\text{ kcal/mol}$.
+* **Molekylær Arkitektur:** $[\text{Fe}_7\text{MoS}_9\text{C}]\text{-klyngekjerne}$ i stiv $[\text{P-N-P}]\text{-pincerligand}$. Sekundær amin $2.8\text{ \AA}$ over $\text{N}_2\text{-bindingslommen}$.
+* **Proton-Koplet Elektronoverføring (PCET):** Senker $\text{TS}_1\text{-barrieren}$ fra $28.5 \to 11.2\text{ kcal/mol}$.
 * **Anodisk Depolarisering (UOR):** Cellespenning $\le 0.998\text{ V}$ ($5.28\text{ kWh/kg NH}_3$).
 * **Kapasitet:** $10.0\text{ kg NH}_3/\text{døgn}$ ved $2.2\text{ kW}$ kontinuerlig last (230V / 10A enfase).
 * **Faradaisk Virkningsgrad:** $\eta_{\text{FE}} \ge 89.4\%$ via $84\text{ kHz}$ QCS-EMS ($+25\text{ mV} / 500\text{ ns}$ pulser).

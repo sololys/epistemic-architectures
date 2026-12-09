@@ -21,7 +21,7 @@ $$\mathbf{\Phi \xrightarrow{\quad \Pi_K \quad} \Omega \xrightarrow{\quad W \quad
 
 ### Den Kausale Treenigheten:
 1. **Masse ($M$):** Skrivebeskyttet WAL-persistens og lagrede Joules.
-2. **Måling ($W$):** Kvantisering via detektorer og $\text{fsync}()$-kvitteringer.
+2. **Måling ($W$):** Kvantisering via detektorer og $\text{fsync}()\text{-kvitteringer}$.
 3. **Tid ($t$):** Diskret sekvensnummer for vitnede kollisjoner ($\Delta\text{Seq} = +1$).
 
 ```text
@@ -41,7 +41,7 @@ $$\mathbf{\Phi \xrightarrow{\quad \Pi_K \quad} \Omega \xrightarrow{\quad W \quad
 ## 🧪 2. Phase 1 (2026): Validation and Laboratory Pilot (Risør)
 
 * **Formål:** Etablere *Witnessed Truth* i et 150 000 NOK laboratoriemiljø i Risør.
-* **Isotopmerking:** Validering av atmosfærisk dinitrogenaktivering via $^{15}\text{N}_2$ merking og $^1\text{H}$-NMR dublettgjenkjenning ($J \approx 72.5\text{ Hz}$).
+* **Isotopmerking:** Validering av atmosfærisk dinitrogenaktivering via $^{15}\text{N}_2$ merking og $^1\text{H}\text{-NMR}$ dublettgjenkjenning ($J \approx 72.5\text{ Hz}$).
 * **K-POD v1.2 Maskinvare:** $80 \times 60 \times 30\text{ cm}$ unibody CNC titan-aluminium chassis drevet av rent springvann.
 * **Elektrokjemi:** $V_{\text{cell}} \le 0.998\text{ V}$ via Urea Oxidation Reaction (UOR), $\text{TS}_1$ senket fra $28.5 \to 11.2\text{ kcal/mol}$.
 * **QCS-EMS Pulsering:** $84\text{ kHz}$ pulser ($\tau_{\text{pulse}} = 500\text{ ns}$) for HER-undertrykkelse ($\eta_{\text{FE}} \ge 89.2\%$).

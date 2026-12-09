@@ -190,7 +190,7 @@ $$\mathrm{StateCandidate} \oplus \mathrm{RealizedConsequence} = 1, \qquad \mathr
 * **Dunbar-skalering (analytisk form):** $\Phi(N) = \frac{\Phi_0}{1 + e^{\lambda(N - D_{\max})}}$. Rekkevidde utover $D_{\max}$ er en strukturell kostnad, ikke en automatisk rettighet.
 * **Eksakt `0 float`-håndhevelse i porten:** I selve `AdmissionEngine` erstattes $\ln$ og $\exp$ av heltallsbaserte oppslagstabeller (LUT) og eksakte brøker (`Fraction`), slik at portbeslutningen er bit-identisk på tvers av maskiner.
 
-## 4. Mekanisk Backpressure, $O(1)$-Kernel og To Grensesnittregimer
+## 4. Mekanisk Backpressure, $O(1)\text{-Kernel}$ og To Grensesnittregimer
 
 * **Minnearena:** $\mathcal{M}_a = (B_{\text{in}}, B_{\text{hold}}, B_{\text{shadow}}, Q_a)$ med eksakt fyllingsgrad $\rho_a = \frac{|B_{\text{in}}| + |B_{\text{hold}}| + |B_{\text{shadow}}|}{|\mathcal{M}_a|} \in \mathbb{Q}$.
 * **Proof-of-Waste:** Når $\rho_a \ge \rho_{\text{hard}}$ settes `read_permit = 0` i $O(1)$ (`read(socket_a) -> 0`, `TCP_window -> 0`), slik at $\text{Cost}_{\text{system}} = O(1)$.

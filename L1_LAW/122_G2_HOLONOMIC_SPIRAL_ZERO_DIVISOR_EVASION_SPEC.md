@@ -16,7 +16,7 @@ EPISTEMISK  : L1 Software Demonstrator (INSPIRED_BY != IMPLEMENTS != PROVES)
 
 ## Abstract
 
-We formalize the **$G_2$ Holonomic Phase-Spiral Evasion Protocol**, solving the fundamental problem of information transport through non-associative, zero-divisor-dense Cayley-Dickson manifolds (16D Sedenions to 256D algebras). Instead of attempting linear traversal or suffering fail-closed stasis collapse, the trajectory $\gamma(t)$ harnesses the non-vanishing associator $[x, y, z] = (xy)z - x(yz)$ as an intrinsic kinetic driver. By coupling the stream to the fundamental calibrated 3-form $\Phi$ of a compact $G_2$-manifold ($\mathcal{M}_7$), the trajectory performs a continuous spinor corkscrew rotation around Calabi-Yau zero modes, preserving strictly positive algebraic curvature $\kappa(\gamma(t)) > 0$ and monotonic descent along the Algebraic Riccati Equation energy manifold $\langle \dot{\gamma}(t), \nabla \text{ARE}(\mathbf{P}) \rangle \le 0$. Throughput is locked at $80\,\text{kHz}$ at an uninterrupted $5.00\,\text{V}$ voltage latch.
+We formalize the **$G_2$ Holonomic Phase-Spiral Evasion Protocol**, solving the fundamental problem of information transport through non-associative, zero-divisor-dense Cayley-Dickson manifolds (16D Sedenions to 256D algebras). Instead of attempting linear traversal or suffering fail-closed stasis collapse, the trajectory $\gamma(t)$ harnesses the non-vanishing associator $[x, y, z] = (xy)z - x(yz)$ as an intrinsic kinetic driver. By coupling the stream to the fundamental calibrated 3-form $\Phi$ of a compact $G_2\text{-manifold}$ ($\mathcal{M}_7$), the trajectory performs a continuous spinor corkscrew rotation around Calabi-Yau zero modes, preserving strictly positive algebraic curvature $\kappa(\gamma(t)) > 0$ and monotonic descent along the Algebraic Riccati Equation energy manifold $\langle \dot{\gamma}(t), \nabla \text{ARE}(\mathbf{P}) \rangle \le 0$. Throughput is locked at $80\,\text{kHz}$ at an uninterrupted $5.00\,\text{V}$ voltage latch.
 
 ---
 
@@ -51,7 +51,7 @@ Banen $\gamma(t)$ defineres eksakt som:
 $$\mathbf{\boxed{\gamma(t) = e^{\Phi t} \cdot \mathbf{x}_0 \cdot \mathcal{A}(\mathbf{p}, t)}}$$
 
 Hvor:
-* $\Phi \in \Omega^3(\mathcal{M}_7)$ er den parallelle, kovariant konstante 3-formen som definerer $G_2$-holonomien.
+* $\Phi \in \Omega^3(\mathcal{M}_7)$ er den parallelle, kovariant konstante 3-formen som definerer $G_2\text{-holonomien}$.
 * $e^{\Phi t}$ genererer en kontinuerlig spinor-rotasjon som krummer banen rundt Calabi-Yau nullmodusene.
 * $\mathcal{A}(\mathbf{p}, t)$ er en lokal gauge-transformasjon som nøytraliserer sedenion-skjevheten.
 
@@ -61,7 +61,7 @@ Hvor:
    Sikrer at banen aldri stagnerer i et sadelpunkt eller kollapser inn i nulldivisoren.
 2. **Monotont Energi-Fall (ARE Desent):**
    $$\langle \dot{\gamma}(t), \nabla \text{ARE}(\mathbf{P}) \rangle \le 0$$
-   Sikrer at systemet konvergerer mot minimal kontrollenergi og stabiliserer $H_\infty$-løkken.
+   Sikrer at systemet konvergerer mot minimal kontrollenergi og stabiliserer $H_\infty\text{-l}$økken.
 
 ---
 

@@ -23,7 +23,7 @@ When critical infrastructure, autonomous sensors, or industrial actuators ($m_A 
      At $L = L^* - 1$ (e.g., $p = 5, q = 8 \implies L^* = 12, L = 11$), the Sturmian ghost word `ABAABABAABA` obeys both period $5$ and period $8$ without collapsing to $\gcd(5, 8) = 1$ ($\implies \mathbf{GATE::HOLD}$, $0.00\text{ V DC}$).
 
 3. **The Center Keystone — Newtonian Causal Mechanics ($\Sigma \vec{F}_{\mathrm{ext}} = \frac{\mathrm{d}\vec{p}}{\mathrm{d}t}$, $\Delta E_k = \int_{x_0}^{x_1} \vec{F}_{\mathrm{ext}} \cdot \mathrm{d}\vec{x}$):**
-   A proposed target endpoint ($x_1 = 4.00\text{ m}$, an $\mathcal{NP}$-point) has **zero operational authority** without a physically verifiable integration path ($\mathcal{P}$-path: $F(t), \Delta t, W_{\mathrm{ext}}$). Direct state mutation (`RAW -> COMMIT`) is causally invalid.
+   A proposed target endpoint ($x_1 = 4.00\text{ m}$, an $\mathcal{NP}\text{-point}$) has **zero operational authority** without a physically verifiable integration path ($\mathcal{P}\text{-path}$: $F(t), \Delta t, W_{\mathrm{ext}}$). Direct state mutation (`RAW -> COMMIT`) is causally invalid.
 
 ---
 
@@ -36,8 +36,8 @@ When critical infrastructure, autonomous sensors, or industrial actuators ($m_A 
 | Candidate | Specification | Residuals ($R_E, R_p, R_x$) | Gate Verdict ($\Omega$) | Realized State |
 | :--- | :--- | :--- | :--- | :--- |
 | **$F_3$ (Physical Contradiction)** | $\Delta p = 20.0\text{ kg}\cdot\text{m/s}$ ($E_k = p^2/2m_A = 80.0\text{ J}$), $W_{\mathrm{ext}} = 0.00\text{ J}$ | $R_E = 80.00\text{ J} > 0$ | **`GATE::KILL`** ($0.00\text{ V DC}$) | $x_{t+1} = 0.00\text{ m}$ |
-| **$F_2$ (Undocumented $\mathcal{NP}$-Point)** | Jump directly to $x_1 = 4.00\text{ m}$ (`RAW -> COMMIT`), no $F(t), \Delta t$ path | $R_x = 4.00\text{ m} > 0$ | **`GATE::HOLD`** ($0.00\text{ V DC}$) | $v(t) = 0.00\text{ m/s}$ |
-| **$F_1$ (Authenticated $\mathcal{P}$-Path)** | $F_1 = 5.00\text{ N}, \Delta t = 2.00\text{ s}, W_{\mathrm{ext}} = 20.00\text{ J}$ ($a = 2.00\text{ m/s}^2$) | $R_E = 0, R_p = 0, R_x = 0$ | **`GATE::OPEN`** ($5.00\text{ V DC}$) | $x(2) = 4.00\text{ m}, v(2) = 4.00\text{ m/s}$ |
+| **$F_2$ (Undocumented $\mathcal{NP}\text{-Point}$)** | Jump directly to $x_1 = 4.00\text{ m}$ (`RAW -> COMMIT`), no $F(t), \Delta t$ path | $R_x = 4.00\text{ m} > 0$ | **`GATE::HOLD`** ($0.00\text{ V DC}$) | $v(t) = 0.00\text{ m/s}$ |
+| **$F_1$ (Authenticated $\mathcal{P}\text{-Path}$)** | $F_1 = 5.00\text{ N}, \Delta t = 2.00\text{ s}, W_{\mathrm{ext}} = 20.00\text{ J}$ ($a = 2.00\text{ m/s}^2$) | $R_E = 0, R_p = 0, R_x = 0$ | **`GATE::OPEN`** ($5.00\text{ V DC}$) | $x(2) = 4.00\text{ m}, v(2) = 4.00\text{ m/s}$ |
 | **Memory Injection Attack** | Direct write $x = 4.00\text{ m}$ to state memory bypassing force integration | $R_x = 4.00\text{ m}$ (`NO_FORCE_HISTORY`) | **`GATE::KILL`** ($0.00\text{ V DC}$) | $x_{t+1} = 0.00\text{ m}$ |
 
 ### Atomic Witness Log (`F1_PATH`)

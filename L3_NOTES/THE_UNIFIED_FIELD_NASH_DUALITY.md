@@ -66,7 +66,7 @@ Using orthogonal projections in finite-dimensional state-space checks is not arb
 *($\implies$)* In an inner-product space, any two vectors $x, y$ of equal norm span a subspace of dimension at most $2$, on which a rotation or reflection maps $x \mapsto y$ while preserving the inner product; extending $T$ as the identity on the orthogonal complement gives a global linear isometry.  
 *($\impliedby$)* Because $\dim V < \infty$, the linear isometry group $G = \mathrm{Iso}(V, \|\cdot\|)$ is a closed, bounded subgroup of $\mathrm{GL}(V)$ and is therefore compact by Heine–Borel. Let $\mu$ be the unique normalized Haar measure on $G$, and choose any auxiliary inner product $\langle \cdot, \cdot \rangle_0$ on $V$. Averaging over $G$,
 $$\langle u, v \rangle_{\mathrm{avg}} = \int_G \langle T(u), T(v) \rangle_0 \, d\mu(T),$$
-defines a $G$-invariant inner product with norm $\|x\|_{\mathrm{avg}}$. Since $G$ acts transitively on the unit sphere $S = \{x \in V \mid \|x\| = 1\}$, $\|x\|_{\mathrm{avg}}$ takes a single constant value $c > 0$ across all $x \in S$. By positive homogeneity, $\|x\| = c^{-1}\|x\|_{\mathrm{avg}}$ for all $x \in V$, so $\|\cdot\|$ is induced by $c^{-2}\langle \cdot, \cdot \rangle_{\mathrm{avg}}$. $\blacksquare$
+defines a $G\text{-invariant}$ inner product with norm $\|x\|_{\mathrm{avg}}$. Since $G$ acts transitively on the unit sphere $S = \{x \in V \mid \|x\| = 1\}$, $\|x\|_{\mathrm{avg}}$ takes a single constant value $c > 0$ across all $x \in S$. By positive homogeneity, $\|x\| = c^{-1}\|x\|_{\mathrm{avg}}$ for all $x \in V$, so $\|\cdot\|$ is induced by $c^{-2}\langle \cdot, \cdot \rangle_{\mathrm{avg}}$. $\blacksquare$
 
 ---
 
@@ -239,7 +239,7 @@ $$\boxed{\mathbf{Reality\;is\;not\;the\;sum\;of\;what\;can\;be\;computed.\;Reali
 2. Gemp, I., Marris, L., & Piliouras, G. (2024). Approximating Nash equilibria in normal-form games via stochastic optimization. *ICLR 2024*.
 3. Landauer, R. (1961). Irreversibility and heat generation in the computing process. *IBM Journal of Research and Development*, 5(3):183–191.
 4. Mozumdar, J. (2026). Lieb–Robinson bounds and entanglement limits in quantum dynamics with finite-dimensional memory. *arXiv:2604.11209*.
-5. Nash, J. F. (1950). Equilibrium points in $n$-person games. *Proceedings of the National Academy of Sciences*, 36(1):48–49.
+5. Nash, J. F. (1950). Equilibrium points in $n\text{-person}$ games. *Proceedings of the National Academy of Sciences*, 36(1):48–49.
 6. Nash, J. F. (1956). The imbedding problem for Riemannian manifolds. *Annals of Mathematics*, 63(1):20–63.
 7. Viswanath, D. (2000). Random Fibonacci sequences and the number $1.13198824\dots$. *Mathematics of Computation*, 69(231):1131–1155.
 8. Zampino, E. J. (2015). *A Note on "An Interesting Equation" by John Nash Jr.* (analyzing J. F. Nash’s May 20, 2015 Abel Prize lecture at the University of Oslo).

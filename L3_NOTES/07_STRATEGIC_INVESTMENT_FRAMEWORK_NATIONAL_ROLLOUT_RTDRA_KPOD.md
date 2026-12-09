@@ -30,8 +30,8 @@ $$\mathbf{\text{NO ENTROPY PENALTY} \quad \Longrightarrow \quad \text{NO REALITY
 
 ## ⚗️ 2. Decentralized Production: K-POD v1.2 Architecture
 
-* $[\text{Fe}_7\text{MoS}_9\text{C}]$-klyngekjerne i $[\text{P-N-P}]$-pincer med sekundær amin proton-relé ($2.8\text{ \AA}$).
-* $\text{TS}_1$-barriere senket fra $28.5 \to 11.2\text{ kcal/mol}$ via PCET.
+* $[\text{Fe}_7\text{MoS}_9\text{C}]\text{-klyngekjerne}$ i $[\text{P-N-P}]\text{-pincer}$ med sekundær amin proton-relé ($2.8\text{ \AA}$).
+* $\text{TS}_1\text{-barriere}$ senket fra $28.5 \to 11.2\text{ kcal/mol}$ via PCET.
 * $V_{\text{cell}} \le 0.998\text{ V}$ via UOR-anodisk depolarisering ($5.28\text{ kWh/kg NH}_3$).
 * $10.0\text{ kg NH}_3/\text{døgn}$ ved $2.2\text{ kW}$ (230V / 10A enfase).
 * $\eta_{\text{FE}} \ge 89.2\%$ ved $84\text{ kHz}$ QCS-EMS pulsering.

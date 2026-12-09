@@ -51,7 +51,7 @@ We anchor all state changes in a "fail-closed" sovereign reality where every tra
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
 
-* **Lag 1 (Elektrokjemi):** K-POD v1.2 bio-uorganisk reaktor i $80 \times 60 \times 30\text{ cm}$ titan-aluminium unibody chassis. $[\text{Fe}_7\text{MoS}_9\text{C}]$-katalyse i $[\text{P-N-P}]$-pincer med $84\text{ kHz}$ QCS-EMS pulsering. $\text{TS}_1: 28.5 \to 11.2\text{ kcal/mol}$ ved $V_{\text{cell}} \le 0.998\text{ V}$ UOR ($5.28\text{ kWh/kg NH}_3$). $12.5\ \mu\text{s}$ fail-closed $\mathbf{GATE::KILL}$ ($0.00\text{ V}$).
+* **Lag 1 (Elektrokjemi):** K-POD v1.2 bio-uorganisk reaktor i $80 \times 60 \times 30\text{ cm}$ titan-aluminium unibody chassis. $[\text{Fe}_7\text{MoS}_9\text{C}]\text{-katalyse}$ i $[\text{P-N-P}]\text{-pincer}$ med $84\text{ kHz}$ QCS-EMS pulsering. $\text{TS}_1: 28.5 \to 11.2\text{ kcal/mol}$ ved $V_{\text{cell}} \le 0.998\text{ V}$ UOR ($5.28\text{ kWh/kg NH}_3$). $12.5\ \mu\text{s}$ fail-closed $\mathbf{GATE::KILL}$ ($0.00\text{ V}$).
 * **Lag 2 (Klassisk Mekanikk):** Vitnet kinetisk overføring. Informasjon er masse-energi; logisk momentum må reflektere reelt fysisk arbeid ($\Delta \mathbf{p} = \int \mathbf{F} dt$).
 
 ---

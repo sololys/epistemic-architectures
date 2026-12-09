@@ -52,7 +52,7 @@ $$\Omega_{\text{room}} = \begin{cases}
 \mathbf{0{,}00\text{ V DC (KILL)}} & \text{hvis } ds^2 > 0 \lor \Delta t > 133{,}4256\text{ ns} \lor \text{Token}_{\text{valid}} = 0
 \end{cases}$$
 
-Dersom en angriper står $3{,}0\text{ m}$ unna på utsiden av mur- eller gipsveggen, passerer UWB-testen ($\Delta t_{\text{UWB}} \approx 20{,}0\text{ ns}$), men veggen absorberer $1550\text{ nm}$-fotonene ($\text{LOS}_{\text{optisk}} = 0$). Porten nekter å åpne og forblir i $0{,}00\text{ V DC}$ (`HOLD`).
+Dersom en angriper står $3{,}0\text{ m}$ unna på utsiden av mur- eller gipsveggen, passerer UWB-testen ($\Delta t_{\text{UWB}} \approx 20{,}0\text{ ns}$), men veggen absorberer $1550\text{ nm}\text{-fotonene}$ ($\text{LOS}_{\text{optisk}} = 0$). Porten nekter å åpne og forblir i $0{,}00\text{ V DC}$ (`HOLD`).
 
 ### 2.2 Port 2: Radiotaus FSO Punkt-til-Punkt Link og Avlyttingsvern (Gaussisk Stråle)
 

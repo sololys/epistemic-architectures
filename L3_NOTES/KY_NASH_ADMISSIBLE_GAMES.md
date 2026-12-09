@@ -1,7 +1,7 @@
 # KY–Nash Spillteori: Håndbok for Admissible Overganger
 ## Admissible Equilibrium: A KY–Nash Theory of Strategic Consequence
 
-> **Abstract:** Classical game theory studies strategic choice within an unconstrained possibility tree, naively identifying choice with actuation. In human, institutional, and fail-closed cyber-physical systems, however, a game is not the set of all conceivable actions, but **the history of authorized transitions**. Between intention and realization stands a consequence gate ($\Omega$). We formalize the **KY–Nash Theory of Admissible Games**, wherein candidate moves ($a' \in \Phi$) must pass structural admissibility tests ($\Pi_K$) and gate authorization ($\Omega \in \{\mathrm{OPEN}, \mathrm{HOLD}, \mathrm{KILL}\}$) before entering realized history ($a_{t+1}$). We introduce the **Integrity-Adjusted Payoff** ($U_i = u_i - C_K - S_{\mathrm{irr}} - R_W$) accounting for structural friction, thermodynamic irreversibility, and public witness cost. We prove that a KY–Nash equilibrium is defined by the absence of improving $\mathrm{OPEN}$-vectors on the two-dimensional strategic surface ($\text{Payoff} \times \text{Admissibility}$), eliminating the illusion of *Ghost Wins*.
+> **Abstract:** Classical game theory studies strategic choice within an unconstrained possibility tree, naively identifying choice with actuation. In human, institutional, and fail-closed cyber-physical systems, however, a game is not the set of all conceivable actions, but **the history of authorized transitions**. Between intention and realization stands a consequence gate ($\Omega$). We formalize the **KY–Nash Theory of Admissible Games**, wherein candidate moves ($a' \in \Phi$) must pass structural admissibility tests ($\Pi_K$) and gate authorization ($\Omega \in \{\mathrm{OPEN}, \mathrm{HOLD}, \mathrm{KILL}\}$) before entering realized history ($a_{t+1}$). We introduce the **Integrity-Adjusted Payoff** ($U_i = u_i - C_K - S_{\mathrm{irr}} - R_W$) accounting for structural friction, thermodynamic irreversibility, and public witness cost. We prove that a KY–Nash equilibrium is defined by the absence of improving $\mathrm{OPEN}\text{-vectors}$ on the two-dimensional strategic surface ($\text{Payoff} \times \text{Admissibility}$), eliminating the illusion of *Ghost Wins*.
 > 
 > $$\boxed{\mathbf{Nash\;stabiliserer\;handling;\;KY\;stabiliserer\;feltet\;der\;handling\;fortsatt\;betyr\;noe.}}$$
 > $$\boxed{\mathbf{Nash\;stabilises\;action;\;KY\;stabilises\;the\;field\;in\;which\;action\;remains\;meaningful.}}$$
@@ -140,7 +140,7 @@ $$\Omega(\tilde{a}) = \begin{cases}
 2. **GHOST WIN (Høy rå gevinst, Lav Admissibility — $\Omega = \mathrm{KILL}$ eller $\Delta U_i < 0$):**  
    En tilsynelatende overlegen seier i det snevre, lokale regnskapet ($\Delta u_i > 0$), men som forurenser eller ødelegger spillets bæreflate ($A < \tau_A - \varepsilon \implies \mathrm{KILL}$, eller spises opp av struktur-, irreversibilitets- og vitnekostnader til $\Delta U_i < 0$).
 3. **SAFE BUT WEAK (Ingen gevinstforbedring, Høy Admissibility — $\Omega = \mathrm{OPEN}$):**  
-   En fullt ut lovlig og strukturbevarende overgang ($A \ge \tau_A + \varepsilon$). Dette er **ikke** en $\mathrm{HOLD}$-tilstand i porten: akkurat som en sjakkdommer tillater et lovlig, men svakt trekk, gir porten $\mathrm{OPEN}$. Aktøren lar være å utføre trekket (eller blir stående i ro) av egen strategisk interesse fordi det ikke forbedrer den integritetsjusterte gevinsten ($\Delta U_i \le 0$).
+   En fullt ut lovlig og strukturbevarende overgang ($A \ge \tau_A + \varepsilon$). Dette er **ikke** en $\mathrm{HOLD}\text{-tilstand}$ i porten: akkurat som en sjakkdommer tillater et lovlig, men svakt trekk, gir porten $\mathrm{OPEN}$. Aktøren lar være å utføre trekket (eller blir stående i ro) av egen strategisk interesse fordi det ikke forbedrer den integritetsjusterte gevinsten ($\Delta U_i \le 0$).
 4. **DEAD NOISE (Ingen gevinst, Lav Admissibility — $\Omega = \mathrm{KILL}$):**  
    Handlinger født av feilberegning eller desperasjon som verken gir uttelling ($\Delta u_i \le 0$) eller tåler strukturtesten ($A < \tau_A - \varepsilon$). Avvises kontant ved porten.
 5. **HOLD-beltet ($\tau_A - \varepsilon \le A < \tau_A + \varepsilon$ — $\Omega = \mathrm{HOLD}$):**  
@@ -152,7 +152,7 @@ $$\Omega(\tilde{a}) = \begin{cases}
 
 I klassisk spillteori er en Nash-likevekt definert ved at ingen spiller kan oppnå høyere nytte ved ensidig avvik. Men klassisk teori spør verken om avviket er admissibelt gjennom porten, eller om tilstanden spillet står i faktisk ble nådd på lovlig vis.
 
-Siden et spill er *historien av autoriserte overganger* fra et intakt startfelt $s_0$, må en gyldig likevektstilstand $s^*$ selv tilhøre mengden av tilstander som kan nås gjennom autoriserte $\mathrm{OPEN}$-overganger under en nøytral port ($\mathrm{Reach}_{\mathrm{OPEN}}(s_0)$). En ulovlig eller port-kapret tilstand blir aldri en gyldig likevekt bare fordi aktøren som tok seg inn dit trives der mens motpartens mottrekk blokkeres:
+Siden et spill er *historien av autoriserte overganger* fra et intakt startfelt $s_0$, må en gyldig likevektstilstand $s^*$ selv tilhøre mengden av tilstander som kan nås gjennom autoriserte $\mathrm{OPEN}\text{-overganger}$ under en nøytral port ($\mathrm{Reach}_{\mathrm{OPEN}}(s_0)$). En ulovlig eller port-kapret tilstand blir aldri en gyldig likevekt bare fordi aktøren som tok seg inn dit trives der mens motpartens mottrekk blokkeres:
 
 $$\boxed{s^* \in E_{\mathrm{KY\text{-}Nash}}(s_0) \iff s^* \in \mathrm{Reach}_{\mathrm{OPEN}}(s_0) \;\land\; \forall i, \; \nexists a_i' \neq s_i^* : \left[ \Omega\Big(\Pi_K\big(\Phi(s^*, a_i')\big)\Big) = \mathbf{OPEN} \;\land\; U_i(s_{-i}^*, a_i') > U_i(s^*) \right]}$$
 
@@ -175,7 +175,7 @@ Et spill er ikke i ro fordi ingen kan drømme om mer. Det er i ro når ingen for
 * **KILL:** Portens aktive, objektive forsvar av spillets overlevelse. Det er ikke et uttrykk for emosjonell motstand, men en strukturell nødvendighet for å hindre at spillet forfaller til støy eller kaos.
 * **Admissibility Dominance:** En tilstand der et trekk dominerer andre kandidater, ikke fordi den lokale gevinsten $u_i$ er størst, men fordi det påfører minimale struktur- og vitnekostnader ($C_K + S_{\mathrm{irr}} + R_W \approx 0$). Det vinner fordi det er bærbart.
 * **Integrity Collapse:** Den systemiske tilstanden som oppstår når en aktør tvinger et uadmissibelt trekk gjennom porten ved hjelp av rå makt, slik at spillets fremtidige regler mister autoritet og tillit opphører.
-* **Closed-Game Asymmetry ($\Omega_1 \neq \Omega_2$):** En situasjon der porten er kapret slik at aktørene har ulik adgang til $\mathrm{OPEN}$. Den dominerende parten får egne overganger autorisert som $\mathrm{OPEN}$, mens motpartens lovlige mottrekk låses i $\mathrm{HOLD}$ eller avvises med $\mathrm{KILL}$. Slik fastlåsing skyldes portmonopol, ikke en gyldig nøytral $\mathrm{KY\text{–}Nash}$-likevekt.
+* **Closed-Game Asymmetry ($\Omega_1 \neq \Omega_2$):** En situasjon der porten er kapret slik at aktørene har ulik adgang til $\mathrm{OPEN}$. Den dominerende parten får egne overganger autorisert som $\mathrm{OPEN}$, mens motpartens lovlige mottrekk låses i $\mathrm{HOLD}$ eller avvises med $\mathrm{KILL}$. Slik fastlåsing skyldes portmonopol, ikke en gyldig nøytral $\mathrm{KY\text{–}Nash}\text{-likevekt}$.
 
 ---
 
@@ -202,11 +202,11 @@ For å demonstrere kraften i KY–Nash-rammeverket analyserer vi et klassisk asy
 * **Ledelsen ($L$):** Ønsker å opprettholde svindelen (høy lokal gevinst $u_L$) og beskytte selskapets fasade.
 
 ### 2. Kandidatrommet ($\Phi$)
-* $V$s kandidater ($a_V \in \Phi_V$):
+* $V\text{s}$ kandidater ($a_V \in \Phi_V$):
   - $a_{V,1}$: Tie stille og være lojal.
   - $a_{V,2}$: Gå til intern kontroll/revisjon (intern varsling).
   - $a_{V,3}$: Gå til media eller Økokrim (ekstern lekkasje).
-* $L$s kandidater ($a_L \in \Phi_L$):
+* $L\text{s}$ kandidater ($a_L \in \Phi_L$):
   - $a_{L,1}$: Korrigere svindelen i stillhet og takke varsleren.
   - $a_{L,2}$: Isolere og diskreditere $V$.
   - $a_{L,3}$: Saksøke og politianmelde $V$ for brudd på taushetsplikten.
@@ -250,7 +250,7 @@ Dersom $V$ lekker eksternt og $L$ knuser $V$ juridisk og PR-messig:
 | Spørsmål | Det Lukkede Spillet (Maktmonopol) | Det Admissible Spillet (KY–Nash) |
 | :--- | :--- | :--- |
 | **Hva det beskytter:** | Beskytter elitens monopol på tolkning og makt. | Beskytter spillets langsiktige overlevelse og spillbarhet. |
-| **Hva det åpner:** | Kortsiktig, rovdrift-basert profitt for portvokterne. | Bærekraftige, verdiskapende $\mathrm{OPEN}$-vektorer med lav vitnekostnad. |
+| **Hva det åpner:** | Kortsiktig, rovdrift-basert profitt for portvokterne. | Bærekraftige, verdiskapende $\mathrm{OPEN}\text{-vektorer}$ med lav vitnekostnad. |
 | **Hva det holder:** | Holder svakere parter i lammende suspensjon ($\mathrm{HOLD}$). | Bruker $\mathrm{HOLD}$ som et kortsiktig test- og avklaringskammer. |
 | **Hva det nekter:** | Nekter uavhengige vitner og transparens. | Nekter falske seire (*Ghost Wins*) og uadmissible trekk. |
 

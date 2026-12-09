@@ -166,7 +166,7 @@ $$\mathrm{KILL} > \mathrm{HOLD} > \mathrm{OPEN}$$
 
 ### Skillet mellom kjøreordre og ettertid
 
-- **`PRE-COMMIT WARRANT` (Kjøreordren):** Et kortlivet, verifiserbart objekt som binder sammen kandidat, projeksjon, $\Omega$-dom, styringsversjon, terskler, `IDC` og et øyeblikksbilde av maskinvaren. Det beviser ikke at handlingen skjedde — bare at den fikk lov under den oppgitte tilstanden.
+- **`PRE-COMMIT WARRANT` (Kjøreordren):** Et kortlivet, verifiserbart objekt som binder sammen kandidat, projeksjon, $\Omega\text{-dom}$, styringsversjon, terskler, `IDC` og et øyeblikksbilde av maskinvaren. Det beviser ikke at handlingen skjedde — bare at den fikk lov under den oppgitte tilstanden.
 - **`D2 COMMIT` (Selve kryssingen):** Utføres utelukkende når alle fem låser er grønne samtidig:
   1. $d_t = \mathrm{OPEN}$
   2. $\mathrm{hardware\_state} = \mathrm{READY}$

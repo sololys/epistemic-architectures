@@ -95,7 +95,7 @@ Det er avgjørende å skille mellom én-veis flytid og det totale round-trip-bud
    $$\Delta t_{\text{roundtrip}} \le \frac{2 \cdot 20{,}0\text{ m}}{299\,792\,458\text{ m/s}} = \frac{40{,}0\text{ m}}{299\,792\,458\text{ m/s}} \approx 133{,}4256\text{ nanosekunder} \quad (\approx 133{,}425\text{ ns})$$
 
 * **Skalaforståelse:** Et nanosekund ($\text{ns}$) er et milliarddels sekund ($10^{-9}\text{ s}$). På ett nanosekund beveger lyset seg omtrent $30\text{ cm}$.
-* **Konklusjon:** Dersom tur-retur-tiden er $133{,}425\text{ ns}$ eller mindre, utgjør det et ubestikkelig fysisk bevis på at enheten beviselig befinner seg innenfor $20{,}0\text{ meters}$-sonen.
+* **Konklusjon:** Dersom tur-retur-tiden er $133{,}425\text{ ns}$ eller mindre, utgjør det et ubestikkelig fysisk bevis på at enheten beviselig befinner seg innenfor $20{,}0\text{ meters}\text{-sonen}$.
 
 ### 3.2 Hvorfor angriperen feiler: Matematikken bak det umulige
 

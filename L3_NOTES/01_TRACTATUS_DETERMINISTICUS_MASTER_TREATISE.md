@@ -20,7 +20,7 @@ Vi presenterer det formelle rammeverket for **Loven om Kausal Inerti** og **Den 
 
 $$\mathbf{\Phi \xrightarrow{\quad \Pi_K \quad} \Omega \xrightarrow{\quad W \quad} \text{AKUERISAAVOQ}}$$
 
-I motsetning til konvensjonelle fail-open informasjonsnettverk som postulerer masseløs og friksjonsfri distribusjon ($P=NP$-illusjonen), beviser vi at ekte tilstandsendringer krever et irreversibelt termodynamisk offer ($\Delta S > 0, Q \ge k_B T \ln 2$). 
+I motsetning til konvensjonelle fail-open informasjonsnettverk som postulerer masseløs og friksjonsfri distribusjon ($P=NP\text{-illusjonen}$), beviser vi at ekte tilstandsendringer krever et irreversibelt termodynamisk offer ($\Delta S > 0, Q \ge k_B T \ln 2$). 
 
 Vi demonstrerer at samfunnets kognitive og infrastrukturelle patologier skyldes fjerningen av motkraft ($F_{AB} = -F_{BA}$). Løsningen er **Infranett** (en 20-meters kvantisert lokal-først protokoll), **K-POD v1.2** (en $2.2\text{ kW}$ desentralisert bio-uorganisk reaktor ved $0.998\text{ V}$), og **RTDRA** ($+9.335\text{ Mrd NOK}$ DFØ $4.0\%$ diskontert samfunnsverdi), forankret i deterministisk diskpersistens ($\text{fsync} \prec \text{RAM} \prec \text{ACK}$).
 

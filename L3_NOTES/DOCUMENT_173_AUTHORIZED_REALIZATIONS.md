@@ -65,7 +65,7 @@ For å gjøre den matematiske formuleringen ugjennomtrengelig for analytisk og f
 ### Presisering I: Tilnærmet Fikspunkt ($\mathrm{Fix}_\varepsilon$)
 I reell fysikk, kraftelektronikk og numerisk analyse (IEEE 754) finnes det aldri en absolutt matematisk likhet $x \equiv \Pi_K(\Phi(x))$. Å kreve eksakt identitet ned til minste bit i et kontinuerlig faserom vil føre til numerisk lammelse på grunn av mikroskopisk støy.
 
-Vi definerer derfor **$\varepsilon$-fikspunktet**:
+Vi definerer derfor **$\varepsilon\text{-fikspunktet}$**:
 
 $$\mathrm{Fix}_{\varepsilon}(\Pi_K \circ \Phi) := \left\{ x \in \mathcal{X} \;\middle|\; \|\Delta_K(x)\| = \|x - \Pi_K(\Phi(x))\| < \varepsilon_{\mathrm{tol}} \right\}$$
 

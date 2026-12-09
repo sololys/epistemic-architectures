@@ -51,7 +51,7 @@ $$\mathbf{\Phi \xrightarrow{\quad \Pi_K \quad} \Omega \xrightarrow{\quad W \quad
 
 ### 3. Arne Næss: The Planetary WAL (Dypøkologi / Økosofi T)
 * **Konsept:** Naturen er ikke en ekstern ressurs (en database vi kan slette fra), men et «relasjonelt totalfelt» med egenverdi.
-* **Mekanikk:** Når teknologien bygger evighetsmaskiner som pumper uendelig entropi ut i biosfæren, begår vi en `force-delete` på vårt eget filsystem. Dypøkologi krever Fail-Closed drift innenfor planetens $\text{fsync}$-grenser ($\dot{S}_{\text{generert}} \le \dot{S}_{\text{sluk}}$).
+* **Mekanikk:** Når teknologien bygger evighetsmaskiner som pumper uendelig entropi ut i biosfæren, begår vi en `force-delete` på vårt eget filsystem. Dypøkologi krever Fail-Closed drift innenfor planetens $\text{fsync}\text{-grenser}$ ($\dot{S}_{\text{generert}} \le \dot{S}_{\text{sluk}}$).
 * **Regel:** Å bevare massen (mangfoldet, fjellene, elvene) er den ultimate sikkerhetskopien.
 
 ---

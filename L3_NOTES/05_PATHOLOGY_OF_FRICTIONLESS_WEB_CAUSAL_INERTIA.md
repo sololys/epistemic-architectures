@@ -95,10 +95,10 @@ $$U_{\text{RTDRA}} = V_{\text{ost}} + C_{\text{fuel}} + C_{\text{MCC}} - \Omega_
 
 ## ⚗️ 6. The Synthesis Engine: K-POD v1.2 & Local Production
 
-* $[\text{Fe}_7\text{MoS}_9\text{C}]$-katalysator med $[\text{P-N-P}]$-pincer. $\text{TS}_1$ senket fra $28.5 \to 11.2\text{ kcal/mol}$ via PCET.
+* $[\text{Fe}_7\text{MoS}_9\text{C}]\text{-katalysator}$ med $[\text{P-N-P}]\text{-pincer}$. $\text{TS}_1$ senket fra $28.5 \to 11.2\text{ kcal/mol}$ via PCET.
 * $0.998\text{ V}$ UOR-anodisk depolarisering.
 * $10.0\text{ kg NH}_3/\text{døgn}$ ved $2.2\text{ kW}$ kontinuerlig last ($\eta_{\text{FE}} \ge 89.2\%$).
-* ${}^{15}\text{N}_2$-isotopmerking ($J \approx 72.5\text{ Hz}$).
+* ${}^{15}\text{N}_2\text{-isotopmerking}$ ($J \approx 72.5\text{ Hz}$).
 
 ---
 

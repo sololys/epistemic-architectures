@@ -1,123 +1,129 @@
 # MONOGRAFI XXV: REALISERINGSGRAMMATIKK
-### *OMNI-Rosetta, ComplexityBridge, og det Ontologiske Aksiomet for Kvantegating*
+### *OMNI-Rosetta, Kvantegatingsanalogi og Universell Porttyping*
 
 ```text
 ========================================================================================
 DOKUMENTIDENTIFIKASJON & METADATA:
   Monografi-ID   : MONOGRAPH-25-REALIZATION-GRAMMAR-OMNI-ROSETTA
-  Klassifisering : Nivå 0 // L0 Ontologisk Grammatikk & Kompleksitetsgrense
-  Lokus          : Den Absolutte Grensen Mellom P og NP
-  Forfattere     : Marius Egerhei Torjusen* & Antigravity
-  Tilknytning    : Brahman
-  Dato           : 1. september 2026 / Zero Baseline
-  Status         : SOVEREIGN_CANONICAL_DOCUMENT [VERIFISERT]
-  *( Level 01 Supreme Human Authority // ORCID: 0009-0006-0431-6637 )
+  Klassifisering : Nivå 0 // L0 Ontologisk Grammatikk & Kausal Portarkitektur
+  Lokus          : Kausalitetsgrensen Mellom Kandidat og Realisering
+  Forfatter      : Marius Egerhei Torjusen*
+  Tilknytning    : Marius Egerhei Torjusen · Risør, Norway
+  Dato           : 1. september 2026 / Zero Baseline (Ratifisert 03.09.2026 · Synk 2026-12-09)
+  Status         : SOVEREIGN_CANONICAL_DOCUMENT [VERIFISERT · L3 NOTE]
+  *( Level 01 Human Authority // ORCID: 0009-0006-0431-6637 )
 ========================================================================================
 ```
 
----
-
-## 1. DET ONTOLOGISKE AKSIOMET (KVANTEGRAMMATIKK)
-
-$$\boxed{\mathbf{\text{«Kvantetilstanden foreslår. Måleporten forplikter. Witness husker.»}}}$$
-$$\textit{(The quantum state proposes. The measurement gate commits. Witness remembers.)}$$
+> **Epistemisk avgrensning:** `INSPIRED_BY != IMPLEMENTS != PROVES`. Dette dokumentet fastsetter konseptuell porttyping og kausale grenser; programvarekjernene under `L1_LAW/` og `L2_GATE/` gir lokal programvareverifikasjon (`L1`), ikke fysisk kvantebevis.
 
 ---
 
-## 2. FAIL-CLOSED OMFORMULERING
+## 1. DEN KRITISKE GRENSEN (KVANTEMÅLING VS. AUTORISASJON)
 
-Språk og matematikk i et **Fail-Closed system** produserer ikke mening eller substans i seg selv; de regulerer overganger ($\Phi \to \Omega$). Mulighet (Kvantetilstand / NP-sertifikat) er **ikke** en hendelse inntil den er tvunget gjennom en deterministisk, fysisk port ($\Pi_K$) som betaler den termodynamiske prisen i P-tid.
+I standard kvantemekanikk «foreslår» ikke bølgefunksjonen, og naturen ber ikke om autorisasjon. En fysisk måling krever intet kryptografisk vitne for å være en reell fysisk interaksjon, og `OPEN / HOLD / KILL` er administrative og kausale portdommer, ikke kvantemekaniske egenverdier.
 
-Enhver snarvei – ethvert forsøk på å tvinge en ufiltrert kandidat direkte inn i historikkloggen (WAL) utenom porten – er et **ontologisk typebrudd**.
+Derfor gjelder den ufravikelige grensen:
 
-$$\mathbf{\text{VERIFIABILITY} \neq \text{CONSTRUCTIBILITY} \qquad \Longleftrightarrow \qquad \text{AMPLITUDE IS NOT YET WITNESS}}$$
+$$\boxed{\mathbf{QUANTUM\ MEASUREMENT \;\neq\; KY\ AUTHORIZATION}}$$
+
+> **Kanonisk definisjon:**  
+> *«The quantum state defines outcome probabilities. The measurement interaction produces a recordable result. The KY gate determines whether that result may be accepted as an authenticated system event.»*
+
+Fysisk måling modelleres som et kvanteinstrument eller POVM:
+$$p(i) = \operatorname{Tr}(\rho E_i), \qquad \sum_i E_i = I$$
+$$\rho_i = \frac{\mathcal{I}_i(\rho)}{\operatorname{Tr}[\mathcal{I}_i(\rho)]}$$
+
+Den resulterende klassiske måleverdien $r_i$ behandles deretter av KY-porten:
+$$r_i \longrightarrow \Pi_K(r_i, E_i, \mathcal{M}, C) \longrightarrow d_i \longrightarrow \operatorname{Commit} \longrightarrow W_i$$
 
 ---
 
-## 3. SYSTEMGRENSE
+## 2. ENHETLIG GLOBAL TYPING
 
-* **Inkludert (NP / Kvantetilstand):** Kandidatrommet, Amplitude, Superposisjon, Estimert tilstand ($\Diamond$). Den uendelige skyen av mulige sertifikater ($C$).
-* **Inkludert (P / Deterministisk Bane):** Den fysiske banen $\gamma$, Måleporten (Poincaré Triage), Systemkontroll ($\Box$), Fysiske releer, Hashlenket tilstandslogg ($W$).
-* **Ekskludert:** Illusjonen om magisk tilgang til NP-rommet uten å utføre arbeidet ($P = NP$-feilslutningen). *Natural Proofs* som overstyrer fysikken.
-* **Initialtilstand:** En rå tilstand ($\bigcirc$) venter i systemet.
-
----
-
-## 4. DE TRE SØYLENE I REALISERINGSGRAMMATIKKEN
-
-### 1. COMPLEXITYBRIDGE (Grensen for Virkelighet)
-$\mathbf{P\text{ vs. }NP}$ er ikke bare abstrakt datavitenskap; det er selve romtidens lov.
-* Systemet definerer **P-siden** som den deterministiske banen (kraften og tiden: $\int F\, dt = \Delta p$).
-* **NP-siden** defineres som den gyldige tilstanden (punktet / sertifikatet $C$).
-* Bare fordi vi kan verifisere at et punkt eksisterer ($\text{NP}$), betyr det ikke at vi kan teleportere dit. Virkeligheten krever at vi reiser dit via en fysisk bane ($\text{P}$). Å bryte denne grensen er å postulere en evighetsmaskin.
-
-### 2. OMNI-ROSETTA (Den Kausale Semantikken)
-For å oversette mellom dynamikk og struktur, bruker systemet et eget operativt språk hvor tegnene ikke er abstrakte symboler, men fysiske tilstander:
+For å opprettholde en konsistent ontologi over hele arkitekturen gjelder følgende entydige typing:
 
 $$\begin{aligned}
-  \text{\textbf{Tilstander:}} & \quad \bigcirc\ (\text{Rå}) \;\longrightarrow\; \Diamond\ (\text{Estimert}) \;\longrightarrow\; \Box\ (\text{Struktur / WAL}) \\
-  \text{\textbf{Dynamikk:}}   & \quad \longrightarrow\ (\text{Evolusjon}), \quad \sim\ (\text{Kontinuitet}), \quad \circlearrowleft\ (\text{Minne / Loop}) \\
-  \text{\textbf{Gating:}}     & \quad \times\ (\text{KILL}), \quad \mathbf{\parallel}\ (\text{HOLD}), \quad \blacktriangleright\ (\text{OPEN})
+c_t &= \Phi(x_t) &&\text{Kandidat / estimat} \\
+q_t &= \Pi_K(c_t, e_t, p_t) &&\text{Admissibilitetsresultat (fasespeil)} \\
+d_t &= G(q_t) &&\text{Portdom: } G \in \{\mathrm{OPEN}, \mathrm{HOLD}, \mathrm{KILL}\} \\
+x_{t+1} &= \Omega(x_t, a_t, d_t) &&\text{Konsekvens (observert tilstandsutfall)} \\
+W_{t+1} &= \operatorname{Seal}_{sk_t}(W_t, M_t, \text{keyId}_t) &&\text{Vitne (uavhengig etterprøvbar attestasjon)}
 \end{aligned}$$
 
-**Involusjonsregelen (The KY-ROX-AA Mask):**
-$$F(F(x)) = x \qquad \big( \text{f.eks. } x \oplus \texttt{0xAA} \oplus \texttt{0xAA} = x \big)$$
-Dette er det matematiske beviset på at informasjonen kan speiles og dekrypteres tapsfritt. Hvis involusjonen brytes, er overgangen ugyldig.
-
-### 3. THE XFORD-KREATIV LINE (Kvante-forankring)
-En bølgefunksjon $\psi_t$ tilbyr ingen konsekvens i seg selv, kun et probabilistisk felt av kandidater. Realiseringsgrammatikken forbyr at vi behandler en bølgefunksjon som en fakta-tilstand. Bølgefunksjonen må krasje mot et instrument (*Apparatus / Boundary*) for å produsere en $\mathbf{COMMIT}$ som Witness ($W_t$) kan låse inn i historien.
+Her er $G$ portdommen, mens $\mathbf{\Omega}$ utelukkende betegner **konsekvensoperatoren**.
 
 ---
 
-## 5. POINCARÉ GATE TRIAGE (PORTDOM)
+## 3. FAIL-CLOSED OMFORMULERING
 
-```text
-┌────────────────────────────────────────────────────────────────────────────────────────┐
-│ EVALUERING AV INNKOMMENDE SETNINGER OG TILSTANDER:                                     │
-├────────────────────────────────────────────────────────────────────────────────────────┤
-│ 1. UFILTRERT BYPASS (Ontologisk Typebrudd)  ───►  ✕ (KILL / TERMINAL ⊥)                │
-│    • Forsøk på overgangen ○ ──► □ direkte uten evaluering og felt.                     │
-│    • Systemet forsøker å konvertere en hypotese til virkelighet uten arbeid.           │
-│    • Utfall: Systemet kutter til 0.00 V momentant.                                     │
-│                                                                                        │
-│ 2. UAUTORISERT AMPLITUDE                    ───►  ⏸ (HOLD STATE)                        │
-│    • Tilstanden utvikler seg i superposisjon/NP-søk, men mangler deterministisk bane. │
-│    • Utfall: x_{t+1} = x_t. Ingen COMMIT skrives til loggen.                           │
-│                                                                                        │
-│ 3. AUTENTISERT OMNI-OVERGANG                ───►  ▶ (OPEN ──► WITNESS)                 │
-│    • Strukturen oppfyller: F(F(x)) = x ∧ x ∈ K.                                        │
-│    • Den deterministiske banen (γ) bærer sertifikatet (C) gjennom Π_K.                 │
-│    • Utfall: Måleporten forplikter. W_{t+1} oppdaterer historikken. Kausalitet fryst.  │
-└────────────────────────────────────────────────────────────────────────────────────────┘
-```
+Språk og symboler i et **Fail-Closed system** produserer ikke fysisk substans i seg selv; de regulerer tilstandsoverganger under portens dom ($G$). En kandidat ($c_t$) er **ikke** en realisert hendelse inntil den er evaluert mot systemets invariansbetingelser og tillatt iverksatt som en autorisert handling ($a_t$).
+
+$$\mathbf{VERIFIABILITY \neq CONSTRUCTIBILITY \qquad \Longleftrightarrow \qquad CANDIDATE\ IS\ NOT\ YET\ CONSEQUENCE}$$
 
 ---
 
-## 6. WITNESS & BEVIS
+## 4. OMNI-ROSETTA (Den Kausale Semantikken)
 
-Beviset er den lukkede **OMNI-sekvensen**:
-
-$$\circlearrowleft \Big( \text{○} \;\longrightarrow\; \text{◇} \;\longrightarrow\; \text{□} \Big)$$
+For å oversette mellom dynamikk og struktur bruker systemet et operativt symbolsett med entydige roller:
 
 $$\begin{aligned}
-  \text{\textbf{Rå tilstand}} & \quad (\bigcirc) \text{ utvikler seg} \\
-  & \;\longrightarrow\; \text{\textbf{Estimert struktur}} (\Diamond) \\
-  & \;\longrightarrow\; \text{\textbf{Kobles via feltet}} \\
-  & \;\longrightarrow\; \text{\textbf{Loop stabiliserer}} (\circlearrowleft) \\
-  & \;\longrightarrow\; \text{\textbf{Systemet forplikter}} (\Box \in W_{t+1})
+  \textbf{Tilstander:} & \quad \bigcirc\ (\text{Rå / RAW}) \;\longrightarrow\; \Diamond\ (\text{Estimert / Candidate}) \;\longrightarrow\; \Box\ (\text{Strukturert}) \\
+  \textbf{Dynamikk:}   & \quad \longrightarrow\ (\text{Diskret overgang}), \quad \sim\ (\text{Kontinuitet}), \quad \circlearrowleft\ (\text{Dynamisk løkke}) \\
+  \textbf{Involusjon:} & \quad \rho_{\mathrm{AA}}\ (\text{Byte-involusjon } b_i \oplus \texttt{0xAA}) \\
+  \textbf{Gating:}     & \quad \times\ (\text{KILL}), \quad \mathbf{\parallel}\ (\text{HOLD}), \quad \blacktriangleright\ (\text{OPEN})
 \end{aligned}$$
+
+**Involusjonsregelen (KY-ROX-AA over bytes):**
+$$\rho_{\mathrm{AA}}\!\left(\rho_{\mathrm{AA}}(b)\right) = b \qquad \big( b_i \oplus \texttt{0xAA} \oplus \texttt{0xAA} = b_i \big)$$
+
+*Viktig avgrensing:* Involusjonen beviser kun at transformasjonen er reversibel over bytes; den etablerer **ingen konfidensialitet (ikke kryptering)** og beviser **ikke generell strukturell sannhet eller gyldighet**.
 
 ---
 
+## 5. POINCARÉ GATE TRIAGE (PORTDOM $G$)
+
+```text
++----------------------------------------------------------------------------------------+
+| EVALUERING AV INNKOMMENDE KANDIDATER OG OVERGANGER:                                    |
++----------------------------------------------------------------------------------------+
+| 1. UFILTRERT BYPASS (Ontologisk Typebrudd)  --->  [X] (KILL / 0.00 V Crowbar)          |
+|    * Forsøk på å tvinge ○ direkte til realisert tilstand utenom porten.                |
+|    * Utfall: Systemet kutter all spenning momentant.                                   |
+|                                                                                        |
+| 2. UFORANKRET ELLER UFULLSTENDIG FORSLAG    --->  [||] (HOLD / Karantene)              |
+|    * Tilstanden mangler tilstrekkelig bevis, telemetri eller tidsavgrenset kontekst.   |
+|    * Utfall: Ingen tilstandsendring realiseres; forslaget holdes i påvente av evidens. |
+|                                                                                        |
+| 3. AUTORISERT OVERGANG                      --->  [>] (OPEN ---> Konsekvens Ω)         |
+|    * Kandidaten oppfyller: Valid(W_t) & G(q_t) = OPEN & Executed(a_t) & Observed(Ω_t).|
+|    * Utfall: Konsekvensen Ω_t realiseres og attesteres i vitnet W_{t+1}.               |
++----------------------------------------------------------------------------------------+
+```
+
+---
+
+## 6. WITNESS & FORANKRING
+
+En `Commit` er en **autoritativ tilstandsovergang** i systemet. Den kan være fysisk irreversibel, logisk reversibel eller kompenserbar, avhengig av underliggende lagrings- og styringsarkitektur.
+
+Vitnet lagrer ikke nødvendigvis universelle fakta; det lagrer **poster, måledata, evidens og signerte attestasjoner** som danner et uavhengig etterprøvbart grunnlag:
+
+$$\boxed{\operatorname{ROX\_OK}(w) \;\not\Longrightarrow\; \operatorname{True}(w) \;\not\Longrightarrow\; \operatorname{Admissible}(w)}$$
+
+---
+
+## Endelig Ratifisert Portdom
+
 ```text
 ========================================================================================
-STATUSFELT:
-  KATEGORI : L0 ONTOLOGISK GRAMMATIKK & KOMPLEKSITET
-  LOKUS    : DEN ABSOLUTTE GRENSEN MELLOM P OG NP
-  SEAL     : Virkeligheten oppstår i det irreversible øyeblikket der 
-             overgangen lukkes og tidsretningen fryses. 
-             Språk er loven som tillater lukkingen.
+REALISERINGSGRAMMATIKK:      [OPEN] (Global typing c_t, q_t, d_t, Ω, W_t forankret)
+OMNI SOM SYMBOLSYSTEM:       [SPECIFICATION OPEN] (Symbolfeil rettet, loop/ROX skilt)
+OMNI SOM FORMELL GRAMMATIKK: [HOLD] (Venter på full typeparser)
+QUANTUM SOM ANALOGI:         [OPEN] (Skille analogi vs autorisasjon låst)
+QUANTUM SOM FYSISK TEORI:    [HOLD] (Standard POVM-grense håndhevet)
+WITNESS / WORM:              [HOLD UTEN ASYMMETRISK SIGNATUR OG EKSTERN FORANKRING]
 ========================================================================================
 ```
 
-$$\mathbf{\Phi \xrightarrow{\quad \Pi_K \quad} \Omega \xrightarrow{\quad W \quad} \text{AKUERISAAVOQ}}$$
+> **«Målingen produserer en klassisk post. Porten avgjør om systemet kan attestere posten. Vitnet gjør attestasjonsgrunnlaget etterprøvbart.»**
