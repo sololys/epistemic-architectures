@@ -4,7 +4,7 @@
 > **Dokument-ID:** `INFRANETT-V05-POSTSTEMPEL-RISOR-2026-v1.1`  
 > **Forfatter:** Marius Egerhei Torjusen (ORCID: [0009-0006-0431-6637](https://orcid.org/0009-0006-0431-6637))  
 > **Lokus:** Brahman  
-> **Epistemisk Demarkasjon (`AGENTS.md`):** `INSPIRED_BY != IMPLEMENTS != PROVES` · $\boxed{\text{L0 ARKITEKTUR \& LITTER\AE R SYNTESE}}$ · $\boxed{\text{L1 PROGRAMVAREMODELL (`18/18 PASS`)}}$ · $\boxed{\text{L2/L3 FYSISK UWB-MASKINVARE: HOLD}}$
+> **Epistemisk Demarkasjon:** `INSPIRED_BY != IMPLEMENTS != PROVES` · $\boxed{\text{L0 ARKITEKTUR OG ESSAYSYNTESE}}$ · $\boxed{\text{L1 PROGRAMVAREMODELL (`18/18 PASS`)}}$ · $\boxed{\text{L2/L3 FYSISK UWB-MASKINVARE: HOLD}}$
 
 ---
 
@@ -12,7 +12,7 @@ På ytterveggen av kaffebrenneriet i Risør, i skulderhøyde mellom dørkarmen o
 
 Kassen kalles et *InfraTempel*. Hvis du spør en av de faste gjestene inne i varmen hva den gjør, vil vedkommende sannsynligvis ta en slurk av kaffen og si at det er postkassen. Hvis du spør systemarkitekten som har konstruert den, vil han fortelle deg at det er et relativistisk fastpunkt i Minkowski-romtiden. Begge har rett.
 
-I en hel generasjon har vi innrettet samfunnet etter en taus overenskomst: at geografi er en teknisk mangel som venter på å bli utbedret. Vi har lagt glassfiber på havbunnen for at informasjon skal kunne forflytte seg med lysets hastighet, slik at menneskekroppen skal slippe å forflytte seg i det hele tatt. Vi sitter i ro i mørke rom mens dataene reiser. Den utilsiktede følgen av denne ordningen er ikke bare ensomhet, men en stille økonomisk drenering. Når all utveksling foregår gjennom en global sky, fordamper verdiskapingen fra kystbyene, verkstedene og torgene, og kondenserer som ren kapital i tre-fire skatteoptimaliserte datasentre i Virginia og Irland. Stedet opphører å være en nødvendighet; det reduseres til en kulisse.
+I en hel generasjon har samfunnet innrettet seg etter en taus overenskomst: at geografi er en teknisk mangel som venter på å bli utbedret. Det er lagt glassfiber på havbunnen for at informasjon skal kunne forflytte seg med lysets hastighet, slik at menneskekroppen skal slippe å forflytte seg i det hele tatt. Folk sitter i ro i mørke rom mens dataene reiser. Den utilsiktede følgen av denne ordningen er ikke bare ensomhet, men en stille økonomisk drenering. Når all utveksling foregår gjennom en global sky, fordamper verdiskapingen fra kystbyene, verkstedene og torgene, og kondenserer som ren kapital i tre-fire skatteoptimaliserte datasentre i Virginia og Irland. Stedet opphører å være en nødvendighet; det reduseres til en kulisse.
 
 Infranett snur denne bevegelsesligningen på hodet. Her ligger dataene urokkelig fast i veggen, mens menneskene må gå på beina.
 
@@ -42,7 +42,7 @@ $$\Delta t_{\max} = \frac{2 \cdot r_{\max}}{c} = 133.42\text{ ns}$$
 
 Hundre og trettitre komma førtito milliarddels sekund. Det er hele åpningstiden til tempelet for hver enkelt transaksjon.
 
-La oss nå vende tilbake til mannen i kassebilen på kaien, fem hundre meter unna. Han har fremdeles sin kraftige antenne og sin signalforsterker. Men for at radiobølgene hans skal krysse fem hundre meter luft frem til veggen og fem hundre meter tilbake igjen (totalt $1000\text{ m}$), krever naturen en absolutt reisetid på $3335.64\text{ ns}$. Når svaret hans omsider når frem til kaffebrenneriet, har portvakten i veggen stengt vinduet for over tre mikrosekunder siden.
+Vend så blikket tilbake til mannen i kassebilen på kaien, fem hundre meter unna. Han har fremdeles sin kraftige antenne og sin signalforsterker. Men for at radiobølgene hans skal krysse fem hundre meter luft frem til veggen og fem hundre meter tilbake igjen (totalt $1000\text{ m}$), krever naturen en absolutt reisetid på $3335.64\text{ ns}$. Når svaret hans omsider når frem til kaffebrenneriet, har portvakten i veggen stengt vinduet for over tre mikrosekunder siden.
 
 Hva om han forsøker å jukse med selve geometrien og påstår at svaret hans ble levert innenfor fristen på $133.42\text{ ns}$ fra fem hundre meters avstand? Regner man ut det invariante romtidsintervallet ($ds^2 = -c^2\Delta t^2 + \Delta x^2$) for en slik bragd, får man et tall som fysikere kaller *romlignende*:
 

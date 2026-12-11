@@ -1,96 +1,68 @@
-# ⚙️ TECHNICAL CORE: ARCHITECTURE OF DECENTRALIZED SOVEREIGNTY
-### *K-POD v1.2 Electrochemical Synthesis & Infranett v0.4 Protocol Specification*
+# Technical Core: Local-First Nitrogen Synthesis (`K-POD`) and Relativistic Perimeter Gate (`Infranett`)
+### *Physical Consequence Boundaries, Zero-Float Interlocks, and Append-Only Hash-Chain Persistence*
+
+> **Document ID:** `TECH-CORE-KPOD-INFRANETT-TORJUSEN-2026-v1.1`  
+> **Author:** Marius Egerhei Torjusen (ORCID: [0009-0006-0431-6637](https://orcid.org/0009-0006-0431-6637))  
+> **Location:** Risør, Norway  
+> **Epistemic Boundary:** `INSPIRED_BY != IMPLEMENTS != PROVES` (`L1` / `L1.5` software and RTL simulation verified locally; physical hardware in `HOLD`)
+
+---
+
+## 1. Ground State and One-Way Gate Law
+
+Modern industrial control systems often assume that remote cloud connectivity is cheap, fast, and benign. When a fiber trunk is severed or a wireless link is relayed across continents, fail-open controllers either stall or let forged state cross onto physical relays.
+
+I isolate local actuation behind a fail-closed boundary (`KILL > TRAP > HOLD > OPEN`). Proposed actions remain unpowered proposals in `HOLD` (`0.00 V DC`, `0x3C`) until every constraint in the admissible box `K` clears without floating-point rounding (`0 float`), a write-ahead log entry commits via POSIX `fsync()`, and an explicit external witness `W_ext` closes the switch to `5.00 V DC` (`OPEN`, `0xA5`).
 
 ```text
-========================================================================================
-TEKNISK SPESIFIKASJON / MONOGRAF:
-  DOKUMENT-ID             : TECH-CORE-KPOD-INFRANETT-TORJUSEN-2026-v1.0
-  FORFATTER               : Marius Egerhei Torjusen (ORCID: 0009-0006-0431-6637)
-  SELSKAP & LOKUS         : Brahman
-  EPISTEMISK STATUS       : L1 DETERMINISTISK PROGRAMVARE · L3 LAB-PROTOKOLL · KANONISK LOKUS
-========================================================================================
++-----------------------------------------------------------------------------+
+| LOCAL-FIRST CONSEQUENCE STACK (0.00 V DC REST -> 5.00 V DC AUTHORIZED)      |
++-----------------------------------------------------------------------------+
+| BOUNDARY 4 | Optical / UWB Gate : dt_RTT <= 133,425 ps (20.0 m) + 1550 nm   |
+| BOUNDARY 3 | Crash Ledger (WAL) : fsync(COMMIT) < RAM-Mutation < Peer-ACK   |
+| BOUNDARY 2 | Relay & Watchdog   : 12.5 us FPGA trip-free L01 crowbar (0 V) |
+| BOUNDARY 1 | K-POD Reactor Cell : <= 998 mV UOR, 51,488 mg == 51,488 mg     |
++-----------------------------------------------------------------------------+
 ```
 
 ---
 
-## 🏛️ 1. Executive Summary of the Causal Framework
+## 2. `K-POD` Electrochemical Balance and Interlock Envelope
 
-Modern distributed systems suffer from a foundational pathology: the presumption of frictionless, costless state propagation. By eliminating physical resistance and operational counter-forces, these "fail-open" architectures have destabilized both human cognition and critical infrastructure. We propose a strategic departure from this model toward a "fail-closed" architecture anchored in the **Law of Causal Inertia**:
+Rather than compressing nitrogen and hydrogen at `400 C` and `200 bar`, the `K-POD` electrochemical branch couples low-temperature nitrogen reduction with anodic urea oxidation (`UOR`). Every operational check uses exact integer units (`mg`, `mmol`, `mV`, `ppb`, `uOhm`) so software and hardware gates agree bit-for-bit:
 
-$$\mathbf{\Phi \xrightarrow{\quad \Pi_K \quad} \Omega \xrightarrow{\quad W \quad} \text{AKUERISAAVOQ}}$$
-
-### De Fire Kausale Aksiomer:
-* **Kontinuitet:** $\int \mathbf{F} dt = \Delta \mathbf{p}$. Ingen tilstandsendring kan være momentan ($\Delta t \to 0, F \to \infty$ er forbudt).
-* **Termodynamisk Toll:** "No Entropy Penalty = No Reality." ($Q \ge k_B T \ln 2, \Delta S > 0$).
-* **Dødelighet:** Kausal integritet bevares kun når maskinen anerkjenner sine egne grenser ($\mathbf{GATE::HOLD}$).
-* **Resiprositet:** Handling er lik motvirkning ($\mathbf{F}_{AB} = -\mathbf{F}_{BA}$).
-
-```text
-┌─────────────────────────────────────────────────────────────────────────────┐
-│ LAG 7: EKSISTENSIELL FYSIKK (Mening)  : Loven om Kausal Inerti & Friksjon   │
-│ LAG 6: SAMFUNNSMODELL (Anstendighet)  : Newtons 3. lov (F_AB = -F_BA)       │
-│ LAG 5: KOSMISK STRUKTUR (Relativitet) : Asynkront Relativistisk Mesh        │
-│ LAG 4: MESH & TRANSPORT (Infranett)   : 20m Geofence, Noise_KK Mutual Auth  │
-│ LAG 3: DISKPERSISTENS (POSIX WAL)     : POSIX WAL, Deterministic Ancestry   │
-│ LAG 2: KLASSISK MEKANIKK (Newton)     : Newtons 2. lov (∫ F dt = Δp)        │
-│ LAG 1: ELEKTROKJEMI (K-POD v1.2)      : 0.998 V UOR @ 2.2 kW (10 kg/døgn)   │
-└─────────────────────────────────────────────────────────────────────────────┘
-```
+* **Closed stoichiometric ledger (`3,000 mmol e-` basis):** `500 mmol` urea (`30,000 mg`) + `500 mmol` water (`9,000 mg`) + `446 mmol` cathode nitrogen (`12,488 mg`) totals `51,488 mg` in, balancing cleanly to `14,000 mg` anode nitrogen + `22,000 mg` carbon dioxide + `15,164 mg` ammonia + `324 mg` hydrogen (`51,488 mg` out, residual `0 mg`, `0 mg O2`).
+* **Low-voltage anode depolarization:** Substituting UOR (`+0.37 V`) for oxygen evolution (`+1.23 V`) keeps modeled cell terminal voltage below `998 mV` while directing the `324 mg` scrubbed hydrogen side-stream away from subcritical thermal loops toward lignin hydrodeoxygenation (`C8-POD`).
+* **Trip-free hardware watchdog:** Oxygen ingress (`O2 > 100 ppb` / fault flag), high-frequency resistance shorting (`r_hfr <= 20 uOhm`), or pressure overrun (`> 2,500 mbar` mechanical relief valve) cuts power to `0.00 V DC` within one `12.5 us` control cycle (`80 kHz`).
 
 ---
 
-## ⚗️ 2. K-POD v1.2: Bio-Inorganic Electrochemical Synthesis
+## 3. `Infranett` Distance-Bounding and Air-Gap Couriers
 
-Decentralized ammonia synthesis—"nitrogen sovereignty"—is the essential Layer 1 of systemic resilience:
+Radio signal strength (`RSSI`, $P_r \propto P_t / r^2$) proves nothing about physical distance because a directional antenna and amplifier can make a sender `500 m` away look closer than a hand two meters from the box.
 
-* **Molekylær Arkitektur:** $[\text{Fe}_7\text{MoS}_9\text{C}]\text{-klyngekjerne}$ i stiv $[\text{P-N-P}]\text{-pincerligand}$. Sekundær amin $2.8\text{ \AA}$ over $\text{N}_2\text{-bindingslommen}$.
-* **Proton-Koplet Elektronoverføring (PCET):** Senker $\text{TS}_1\text{-barrieren}$ fra $28.5 \to 11.2\text{ kcal/mol}$.
-* **Anodisk Depolarisering (UOR):** Cellespenning $\le 0.998\text{ V}$ ($5.28\text{ kWh/kg NH}_3$).
-* **Kapasitet:** $10.0\text{ kg NH}_3/\text{døgn}$ ved $2.2\text{ kW}$ kontinuerlig last (230V / 10A enfase).
-* **Faradaisk Virkningsgrad:** $\eta_{\text{FE}} \ge 89.4\%$ via $84\text{ kHz}$ QCS-EMS ($+25\text{ mV} / 500\text{ ns}$ pulser).
+I replace signal-strength heuristics with speed-of-light Time-of-Flight (`UWB IEEE 802.15.4z`) paired with a `1550 nm` coherent optical line-of-sight lock inside the same enclosed room:
 
----
-
-## 🌐 3. Infranett v0.4: The Fail-Closed Mesh Protocol
-
-* **20-Meters Fysisk Geofence:** $P_r \propto P_t / r^2 \implies r > 20\text{ m} \implies \text{SNR} < \text{SNR}_{\text{min}} \iff \mathbf{GATE::HOLD}$.
-* **Autentisering:** Noise_KK og Ed25519 for zero-roundtrip sikkerhet. Deterministisk Ancestry Handshake forhindrer forgreiningsdivergens.
-* **Sneakernet / Airgap Kurer:** Fysiske kapsler signert med RFC 8785 kanoniske Ed25519-signaturer.
+* **Verifier-measured `133,425 ps` window (`20.0 m` in air):** Only the local verifier's own monotonic round-trip delta $t_{\text{rx}} - t_{\text{tx}} \le 133\,425\text{ ps}$ is admitted. Client-reported turnaround offsets ($t_3 - t_2$) are never subtracted, preventing remote callers from inflating their claimed processing delay to spoof proximity.
+* **Room occlusion and WAN lock:** Radio waves pass through drywall and glass, whereas coherent `1550 nm` light stops at opaque walls (`OPTICAL_LOS_BROKEN -> HOLD`). Any attempt by a remote WAN channel (`src_wan = 1`) to assert immediate `OPEN` cuts directly to `KILL` (`0x00`).
+* **Air-gap courier transport:** Across disconnected coastal stretches, sealed capsules (`Noise_KK` mutual static keys, `Ed25519` over canonical bytes, and `87.85 GHz` honeycomb waveguide shielding + sapphire optical window) carry updates physically on foot, by vessel, or by vehicle.
 
 ---
 
-## 💾 4. Durable-First Persistence & Crash Consistency
+## 4. Durable-First Crash Consistency (`fsync < RAM < ACK`)
 
-$$\boxed{\mathbf{\text{fsync}(\text{COMMIT}) \prec \text{RAM-Mutation} \prec \text{Network-ACK}}}$$
+An authorization bit kept only in volatile RAM breaks causal history if power drops between acknowledgement and disk write. Every local node enforces strict commit ordering before exposing updated state:
 
-### 5-Lock Constrained Decision Collapse (CDC) Watchdog:
-Kutter til $0.00\text{ V}$ på $< 12.5\ \mu\text{s}$ ved:
-1. Oksygeninntrenging: $[\text{O}_2] > 0.1\text{ ppm}$.
-2. Kinetisk isotopeffekt: Utenfor $2.0 \le \text{KIE} \le 7.0$.
-3. Mösbauer isomerskift: $\delta_{\text{Fe}} \notin [0.38, 0.42]\text{ mm/s}$.
-4. Faradaisk virkningsgrad: $\eta_{\text{FE}} < 85\%$.
+$$\text{fsync}(\text{COMMIT}) \prec \text{RAM-Mutation} \prec \text{Network-ACK}$$
+
+Software write-ahead logs (`0600` file descriptors with `EINTR`-safe writes and `fsync` on both file and directory) are **append-only `SHA-256` hash chains**, not physical WORM hardware. Any `ENOSPC` write failure or chain break leaves in-memory state untouched and forces `GATE::KILL` (`0x00`).
 
 ---
 
-## 📊 5. RTDRA: Macroeconomic Utility
+## 5. Non-Borrowing Evidence Matrix (`INSPIRED_BY != IMPLEMENTS != PROVES`)
 
-$$U_{\text{RTDRA}} = V_{\text{ost}} + C_{\text{fuel}} + C_{\text{MCC}} - \Omega_{\text{GDPR}}$$
-
-* **DFØ $4.0\%$ Nåverdi:** $\text{NPV} = \mathbf{+9.335\text{ Milliarder NOK}}$ ($\text{BCR} = 2.87$, 21 mnd payback).
-* **Stresstest (+40% Olje):** $\text{NPV} = \mathbf{+18.139\text{ Milliarder NOK}}$.
-* **Personvernlås:** $\Omega_{\text{GDPR}} = \infty \implies \mathbf{GATE::KILL}$ ved dataeksfiltrasjon.
-
----
-
-## ⛰️ 6. Conclusion: Truth through Friction
-
-$$\mathbf{\Phi \xrightarrow{\quad \Pi_K \quad} \Omega \xrightarrow{\quad W \quad} \text{AKUERISAAVOQ}}$$
-
-> *«Et system som ikke koster noe å drive, gjør ingenting verdt å bevare. Vi bygger ikke evighetsmaskiner; vi bygger maskiner som respekterer dødeligheten og friksjonen nok til å skape sannhet mens de går.»*
-
-```
-===============================================================================
-                       TECHNICAL CORE (K-POD & INFRANETT)
-                             AKUERISAAVOQ. 🔒⚙️
-===============================================================================
-```
+| Layer | Scope | What Is Actually Demonstrated | Boundary |
+| :--- | :--- | :--- | :--- |
+| **`L0`** | Conservation & geometry | Mass-charge integer conservation, Landauer erasure lower bound ($k_B T \ln 2$), and Minkowski round-trip bounds ($ds^2 \le 0$). | Mathematical law does not verify physical parts. |
+| **`L1 / L1.5`** | Software & RTL parity | Deterministic integer Python, ISO C11 (`-mgeneral-regs-only`, UBSan/ASan), `#![no_std]` Rust, and `iverilog -g2012` RTL (`XOR == 0`, `0 float`). | Software verification is not wet-lab chemistry or field certification. |
+| **`L2 / L3`** | Physical bench & field (`HOLD`) | Physical `$^1\text{H-NMR}$` (`72.5 Hz` doublet for `15N2`), continuous electrochemical stack runs, UWB STS silicon, and optical transceivers. | Held strictly in `HOLD` until laboratory and field measurements exist. |

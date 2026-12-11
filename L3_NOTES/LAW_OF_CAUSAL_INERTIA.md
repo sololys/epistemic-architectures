@@ -35,7 +35,7 @@ Han peker mot kassen på bordet. «Der inne er det ingen sky. Ingen servere i Du
 
 ### II. Friksjonens patologi
 
-Det teoretiske byggverket som Torjusen har snekret sammen — nedfelt i et omfangsrikt vitenskapelig kompendium deponert i CERNs åpne forskningsarkiv Zenodo under DOI-nummeret [`10.5281/zenodo.18436983`](https://doi.org/10.5281/zenodo.18436983), og syntetisert i oversiktsverkene [`00_THE_CAUSAL_INFRASTRUCTURE_MASTER_WHITEPAPER_2026_2031.md`](00_THE_CAUSAL_INFRASTRUCTURE_MASTER_WHITEPAPER_2026_2031.md) og [`04_RTDRA_SOCIOECONOMIC_ENERGY_ROUTING.md`](04_RTDRA_SOCIOECONOMIC_ENERGY_ROUTING.md) — begynner ikke i kjemien, men i erkjennelsesteorien.
+Det teoretiske byggverket som Torjusen har snekret sammen — nedfelt i et omfangsrikt vitenskapelig kompendium deponert i CERNs åpne forskningsarkiv Zenodo under DOI-nummeret [`10.5281/zenodo.18436983`](https://doi.org/10.5281/zenodo.18436983), og syntetisert i oversiktsverkene [`06_TECHNICAL_CORE_DECENTRALIZED_SOVEREIGNTY_KPOD_INFRANETT.md`](06_TECHNICAL_CORE_DECENTRALIZED_SOVEREIGNTY_KPOD_INFRANETT.md) og [`04_RTDRA_SOCIOECONOMIC_ENERGY_ROUTING.md`](04_RTDRA_SOCIOECONOMIC_ENERGY_ROUTING.md) — begynner ikke i kjemien, men i erkjennelsesteorien.
 
 Hans diagnose av den moderne tidsalder er formulert i en læresetning han kaller *Loven om kausal inerti*:
 
@@ -158,7 +158,7 @@ He points toward the enclosure on the table. "In there, there is no cloud. No se
 
 ### II. The Pathology of Friction
 
-The theoretical edifice Torjusen has assembled — deposited in CERN's open research repository Zenodo ([`10.5281/zenodo.18436983`](https://doi.org/10.5281/zenodo.18436983)) and synthesized in [`00_THE_CAUSAL_INFRASTRUCTURE_MASTER_WHITEPAPER_2026_2031.md`](00_THE_CAUSAL_INFRASTRUCTURE_MASTER_WHITEPAPER_2026_2031.md) and [`04_RTDRA_SOCIOECONOMIC_ENERGY_ROUTING.md`](04_RTDRA_SOCIOECONOMIC_ENERGY_ROUTING.md) — begins not in chemistry, but in epistemology.
+The theoretical edifice Torjusen has assembled — deposited in CERN's open research repository Zenodo ([`10.5281/zenodo.18436983`](https://doi.org/10.5281/zenodo.18436983)) and synthesized in [`06_TECHNICAL_CORE_DECENTRALIZED_SOVEREIGNTY_KPOD_INFRANETT.md`](06_TECHNICAL_CORE_DECENTRALIZED_SOVEREIGNTY_KPOD_INFRANETT.md) and [`04_RTDRA_SOCIOECONOMIC_ENERGY_ROUTING.md`](04_RTDRA_SOCIOECONOMIC_ENERGY_ROUTING.md) — begins not in chemistry, but in epistemology.
 
 His diagnosis of the modern era is distilled into a theorem he calls *The Law of Causal Inertia*:
 
