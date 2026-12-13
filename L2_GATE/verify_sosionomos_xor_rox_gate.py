@@ -213,23 +213,7 @@ class SosionomosGate:
         actor = self.actors[c.actor_id]
         chash = c.candidate_hash(actor.prev_actor_hash)
 
-        # 0. Backpressure saturation check
-        if actor.pressure() >= RHO_KILL:
-            actor.trapped = True
-            self.shadow_dag.setdefault(c.actor_id, []).append({"hash": chash, "tick": current_tick})
-            self._append_witness(c.actor_id, chash, Decision.TRAP, current_tick, 0)
-            return Decision.TRAP, {"ack_shadow": True, "public": False}
-
-        # 1. Trapped actor: silent shadow routing (no oracle differentiation)
-        if actor.trapped:
-            shadow_seal = rox64(c.phase_word, int(chash[:16], 16), rot=17)
-            self.shadow_dag.setdefault(c.actor_id, []).append(
-                {"hash": chash, "tick": current_tick, "shadow_seal": shadow_seal}
-            )
-            self._append_witness(c.actor_id, chash, Decision.TRAP, current_tick, shadow_seal)
-            return Decision.TRAP, {"ack_shadow": True, "public": False}
-
-        # 2. Ontological XOR state invariant & double-pulse check
+        # 1. Hard NLK KILL checks always preempt TRAP (KILL > TRAP > HOLD > OPEN)
         if not verify_state_xor_invariant(c.state_byte) or c.state_byte != STATE_CANDIDATE:
             actor.kill_count += 1
             self._append_witness(c.actor_id, chash, Decision.KILL, current_tick, 0)
@@ -240,24 +224,38 @@ class SosionomosGate:
             self._append_witness(c.actor_id, chash, Decision.KILL, current_tick, 0)
             return Decision.KILL, {"reason": "MASK_MUTATED"}
 
-        # 3. O(1) AnchorIndex & monotonic sequence check
         parent_temp = self.anchor_index.get(c.parent_hash)
         if parent_temp not in (NodeTemp.HOT, NodeTemp.WARM, NodeTemp.COLD):
             actor.kill_count += 1
             self._append_witness(c.actor_id, chash, Decision.KILL, current_tick, 0)
             return Decision.KILL, {"reason": "ANCHOR_INVALID"}
 
-        if c.sequence != actor.seq_last + 1:
-            actor.kill_count += 1
-            self._append_witness(c.actor_id, chash, Decision.KILL, current_tick, 0)
-            return Decision.KILL, {"reason": "SEQUENCE_INVALID"}
-
-        # 4. Amygdala brake (0 float LUT)
         delay = amygdala_delay_ticks(c.excitation)
         if delay is None:
             actor.kill_count += 1
             self._append_witness(c.actor_id, chash, Decision.KILL, current_tick, 0)
             return Decision.KILL, {"reason": "EXCITATION_OVER_MAX"}
+
+        # 2. Backpressure saturation & trapped actor silent shadow routing (no oracle)
+        if actor.pressure() >= RHO_KILL:
+            actor.trapped = True
+            self.shadow_dag.setdefault(c.actor_id, []).append({"hash": chash, "tick": current_tick})
+            self._append_witness(c.actor_id, chash, Decision.TRAP, current_tick, 0)
+            return Decision.TRAP, {"ack_shadow": True, "public": False}
+
+        if actor.trapped:
+            shadow_seal = rox64(c.phase_word, int(chash[:16], 16), rot=17)
+            self.shadow_dag.setdefault(c.actor_id, []).append(
+                {"hash": chash, "tick": current_tick, "shadow_seal": shadow_seal}
+            )
+            self._append_witness(c.actor_id, chash, Decision.TRAP, current_tick, shadow_seal)
+            return Decision.TRAP, {"ack_shadow": True, "public": False}
+
+        # 3. Monotonic sequence check for untrapped actors
+        if c.sequence != actor.seq_last + 1:
+            actor.kill_count += 1
+            self._append_witness(c.actor_id, chash, Decision.KILL, current_tick, 0)
+            return Decision.KILL, {"reason": "SEQUENCE_INVALID"}
 
         elapsed = current_tick - c.created_tick
         if elapsed < delay:
@@ -369,6 +367,34 @@ class TestSosionomosXorRoxGate(unittest.TestCase):
         self.assertTrue(info["ack_shadow"])
         self.assertFalse(info["public"])
         self.assertEqual(len(gate.public_dag), 1)  # only genesis
+
+        # Follow-up valid-format spam stays silently trapped (no sequence oracle)
+        c_seq2 = Candidate("bot_1", "spam 2", gate.genesis_hash, 2, 10, 5, 1)
+        d_seq2, info_seq2 = gate.admit(c_seq2, current_tick=1)
+        self.assertEqual(d_seq2, Decision.TRAP)
+        self.assertFalse(info_seq2["public"])
+
+        # NLK KILL > TRAP: forged provenance, XOR mutation, and invalid state override TRAP
+        c_bad_prov = Candidate("bot_1", "forged anchor", "0" * 64, 2, 10, 5, 2)
+        d_prov, info_prov = gate.admit(c_bad_prov, current_tick=2)
+        self.assertEqual(d_prov, Decision.KILL)
+        self.assertEqual(info_prov["reason"], "ANCHOR_INVALID")
+
+        c_bad_mask = Candidate(
+            "bot_1", "bad mask", gate.genesis_hash, 2, 10, 5, 3,
+            phase_mask_out=0xAAAA, phase_mask_back=0xAAAB,
+        )
+        d_mask, info_mask = gate.admit(c_bad_mask, current_tick=3)
+        self.assertEqual(d_mask, Decision.KILL)
+        self.assertEqual(info_mask["reason"], "MASK_MUTATED")
+
+        c_bad_state = Candidate(
+            "bot_1", "bad state", gate.genesis_hash, 2, 10, 5, 4,
+            state_byte=STATE_INVALID_BOTH,
+        )
+        d_st, info_st = gate.admit(c_bad_state, current_tick=4)
+        self.assertEqual(d_st, Decision.KILL)
+        self.assertEqual(info_st["reason"], "INVALID_STATE_SUPERPOSITION")
 
     def test_05_cold_anchor_survives_cooling_and_witness_chain_valid(self) -> None:
         gate = SosionomosGate()
