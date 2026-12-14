@@ -222,3 +222,15 @@ To prevent unbounded recursive tree growth before admissibility checks, clauses 
 | **Mandatory Witness Suffix** | Rejects bare state claims and routes `-CAND`, `-TRACE`, and `-DIRECT` separately | Morphological evidentiality in Pirahã (Everett, `2005`) | Natural-language typology proves no physical quantum interpretation |
 | **Relative Whistle-Phase Span** | Exact integer span $\lvert\phi_a - \phi_b\rvert \le \Delta\phi_{\max}$ with `0` floats | Relational pitch/contour transmission without discrete number lists | Relative integer phase spans do not modify the Born rule |
 | **Flat 3-Tick Clause Bound** | Rejects `depth > 1` nesting (`KILL`) and bounds trace to `3` ticks | Paratactic single-clause chaining (`depth <= 1`) | Bounded syntactic depth implies no complexity-theoretic separation |
+
+---
+
+## XII. Synchronous Hardware-Locked Addendum (`v0.3`)
+
+While Sections I through XI (`v0.2`) remain frozen as the reference note, `v0.3` tightens the operational gate into a synchronous hardware contract verified in [`L2_GATE/verify_quantum_evidential_grammar_v0_3_gate.py`](../L2_GATE/verify_quantum_evidential_grammar_v0_3_gate.py):
+
+* **1-to-1 Suffix Bijection:** `-CAND` maps exclusively to `HOLD (0x3C)`, `-TRACE` maps exclusively to `TRAP (0x5A)` quarantine, and `-DIRECT` maps to `OPEN (0xA5)` only after at least two `-CAND` warmup cycles (`3` frames), an independent fresh Witness, and no candidate-ID replay.
+* **Same-Cycle `2`-Bit Depth Register & Hygiene:** A `2`-bit saturating state register (`0`, `1`, `2`) halts on the cycle where nesting reaches depth `2` and routes directly to `TRAP (0x5A)`. Mismatched brackets (`(PSI]`), stacked suffixes (`PSI -CAND -DIRECT`), or missing stems (`-DIRECT`) are rejected fail-closed (`TRAP` or `KILL`), freeing `KILL (0x00)` for missing suffixes, forbidden shortcuts (`CAND -> OPEN`), sector overflow (`100 * a^2 > 85 * N`), or hardware pin / monotonic-clock faults.
+* **Two's-Complement Circular Ring-Phase Lock:** Before sorting and subtracting without division, incoming phases undergo an unsigned ingress check (`ring_period_n >= 2` and `0 <= phi < ring_period_n`), routing `INT64_MIN`, negative values, and out-of-ring phases straight to `TRAP (0x5A)` so `min(d, N - d)` never underflows.
+* **`34`-Bit Signed Curvature & Injective Digest:** For `32`-bit signed `q_k` trajectories, the worst-case second difference $\kappa_k = q_k - 2q_{k-1} + q_{k-2}$ spans $\pm(2^{33} - 2)$, requiring `34`-bit signed registers (`int64_t` / `logic signed [33:0]`), paired with an injective Witness payload binding every input field to `witness_head`.
+* **`67`-Bit Reduced Born Bounds:** After handling $(a = 0 \land b = 0) \to \mathrm{HOLD}\,(0\text{x}3\text{C})$, canceling $N = a^2 + b^2$ and $\gcd(100, 85, 15) = 5$ turns $100a^2 > 85N$ and $100a^2 < 15N$ into bit-exact shift-add `67`-bit bounds $3a^2 > 17b^2 \to \mathrm{KILL}\,(0\text{x}00)$ and $17a^2 < 3b^2 \to \mathrm{HOLD}\,(0\text{x}3\text{C})$, safe at `INT32_MIN` without `uint64_t` modulo wraparound or `128`-bit C compiler extensions.

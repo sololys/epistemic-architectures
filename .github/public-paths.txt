@@ -42,6 +42,7 @@ L2_GATE/verify_norcics_digital_twin_llm_gate.py
 L2_GATE/verify_public_surface.py
 L2_GATE/verify_pwr2_scrambling_collective_gate.py
 L2_GATE/verify_quantum_evidential_grammar_gate.py
+L2_GATE/verify_quantum_evidential_grammar_v0_3_gate.py
 L2_GATE/verify_sosionomos_xor_rox_gate.py
 L2_GATE/verify_two_track_prose_gate_x01_x12.py
 L2_GATE/verify_w2_five_proof_chains.py

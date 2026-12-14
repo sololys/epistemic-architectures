@@ -41,6 +41,7 @@ gate: law
 	@$(PYTHON) $(GATE_DIR)/verify_two_track_prose_gate_x01_x12.py || ($(MAKE) kill && exit 1)
 	@$(PYTHON) $(GATE_DIR)/verify_sosionomos_xor_rox_gate.py || ($(MAKE) kill && exit 1)
 	@$(PYTHON) $(GATE_DIR)/verify_quantum_evidential_grammar_gate.py >/dev/null || ($(MAKE) kill && exit 1)
+	@$(PYTHON) $(GATE_DIR)/verify_quantum_evidential_grammar_v0_3_gate.py >/dev/null || ($(MAKE) kill && exit 1)
 	@$(PYTHON) $(GATE_DIR)/verify_w2_five_proof_chains.py >/dev/null || ($(MAKE) kill && exit 1)
 	@$(PYTHON) -m unittest $(GATE_DIR)/test_record_witness.py >/dev/null || ($(MAKE) kill && exit 1)
 	@echo "[+] L2_GATE: Konsekvensgrenser respektert. Klar for W^2 vitne."
