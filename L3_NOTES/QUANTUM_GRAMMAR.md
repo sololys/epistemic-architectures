@@ -68,27 +68,28 @@ This is not yet measurement. It is an admissible candidate structure that satisf
 
 ## IV. The Quantum Gate
 
-The quantum gate executes the non-negotiable supervisory decision:
+The quantum gate executes the non-negotiable supervisory decision under the strict priority lattice $\mathrm{KILL\,(0x00) > TRAP\,(0x5A) > HOLD\,(0x3C) > OPEN\,(0xA5)}$:
 
-$$\Omega_Q(\tilde{x}_{t+1}) \in \{\mathrm{OPEN}, \mathrm{HOLD}, \mathrm{KILL}\}$$
+$$\Omega_Q(\tilde{x}_{t+1}) \in \{\mathrm{OPEN}, \mathrm{HOLD}, \mathrm{TRAP}, \mathrm{KILL}\}$$
 
-* **$\mathrm{OPEN}$:** The candidate is fully admissible for interaction, measurement, or continued evolution.
-* **$\mathrm{HOLD}$:** The system remains coherent, unresolved, insufficiently warranted, or uncommitted to irreversible outcome. Coherence is preserved without faking an event.
-* **$\mathrm{KILL}$:** The candidate violates structure (invalid normalization, basis mismatch, forbidden transition, apparatus inconsistency, or non-admissible outcome) and is terminated.
+* **$\mathrm{OPEN}$ (`0xA5`):** The candidate is admissible for measurement or permitted actuation (`u_perm`), backed by valid Witness history and causal tick monotonicity.
+* **$\mathrm{HOLD}$ (`0x3C`, `0.00 V DC`):** The system remains coherent, unresolved, insufficiently warranted, or in cold startup buffer. Coherence is preserved without faking a measurement event.
+* **$\mathrm{TRAP}$ (`0x5A`, `0.00 V DC`):** One-way bulkhead quarantine for polarized conflict, unsupported `-DIRECT` witness claim, or phase-span breach until trip-free `Level 01` rising-edge clearance back to `HOLD`.
+* **$\mathrm{KILL}$ (`0x00`, `0.00 V DC`):** The candidate violates structure (invalid normalization, basis mismatch, forbidden `RAW -> COMMITTED` shortcut, nested clause recursion `depth > 1`, non-monotonic tick, or apparatus fault) and latches terminal isolation.
 
 The decision is rendered as:
 
 $$d_{t+1} = \Omega_Q(\tilde{x}_{t+1})$$
 
-and the deterministic commit rule is enforced:
+and the deterministic commit rule enforces permitted measurement actuation (never asserting authority over external physical reality itself):
 
 $$x_{t+1} = \begin{cases} 
 \tilde{x}_{t+1}, & d_{t+1} = \mathrm{OPEN} \\ 
-x_t, & d_{t+1} = \mathrm{HOLD} \\ 
+x_t, & d_{t+1} \in \{\mathrm{HOLD}, \mathrm{TRAP}\} \\ 
 \bot, & d_{t+1} = \mathrm{KILL} 
 \end{cases}$$
 
-$$\boxed{\mathbf{The\;wavefunction\;proposes.\;The\;gate\;authorises\;consequence.}}$$
+$$\boxed{\mathbf{The\;wavefunction\;proposes.\;The\;gate\;authorises\;permitted\;consequence.}}$$
 
 ---
 
@@ -139,11 +140,12 @@ Raw quantum preparation cannot transition into committed consequence without pas
 
 ---
 
-## VII. OPEN / HOLD / KILL Semantics
+## VII. OPEN / HOLD / TRAP / KILL Semantics
 
-* **$\mathrm{OPEN}$:** $\Omega_Q(\tilde{x}) = \mathrm{OPEN}$. The state is admissible, the basis is defined, the apparatus context is coherent, the outcome can be recorded, and the Witness can carry the commit.
-* **$\mathrm{HOLD}$:** $\Omega_Q(\tilde{x}) = \mathrm{HOLD}$. The state remains a candidate. Coherence is preserved, warrant is insufficient, or no irreversible measurement has yet occurred. $\mathrm{HOLD}$ is the disciplined refusal to force a premature collapse.
-* **$\mathrm{KILL}$:** $\Omega_Q(\tilde{x}) = \mathrm{KILL}$. The transition violates physical or mathematical invariants: invalid normalization ($\langle\psi|\psi\rangle \neq 1$), basis mismatch, apparatus anomaly, or non-repeatable outcome.
+* **$\mathrm{OPEN}$ (`0xA5`):** $\Omega_Q(\tilde{x}) = \mathrm{OPEN}$. The state is admissible, the basis is defined, at least `2` clock cycles (`3` strictly monotonic integer ticks) have elapsed from startup, the apparatus context is coherent, and Witness carries the pre-commit digest.
+* **$\mathrm{HOLD}$ (`0x3C`):** $\Omega_Q(\tilde{x}) = \mathrm{HOLD}$. The state remains a reversible candidate (`0.00 V DC`). Coherence is preserved without premature collapse or silent timeout promotion.
+* **$\mathrm{TRAP}$ (`0x5A`):** $\Omega_Q(\tilde{x}) = \mathrm{TRAP}$. One-way bulkhead quarantine isolates any claim asserting direct realization without an external witness or exceeding phase-span bounds.
+* **$\mathrm{KILL}$ (`0x00`):** $\Omega_Q(\tilde{x}) = \mathrm{KILL}$. The transition violates structural invariants: invalid normalization ($\langle\psi|\psi\rangle \neq 1$), basis mismatch, recursive clause nesting (`depth > 1`), clock regression, or non-admissible shortcut.
 
 $$\boxed{\mathbf{A\;quantum\;outcome\;without\;Witness\;is\;not\;an\;event.\;It\;is\;an\;assertion.}}$$
 
@@ -175,7 +177,7 @@ $$\begin{aligned}
 x'_{t+1} &= \Phi_Q(x_t) && \text{(Generated candidate)} \\
 \tilde{x}_{t+1} &= \Pi_Q(x'_{t+1}) && \text{(Admissibility projection)} \\
 d_{t+1} &= \Omega_Q(\tilde{x}_{t+1}) && \text{(Gate evaluation)} \\
-x_{t+1} &= \begin{cases} \tilde{x}_{t+1}, & d_{t+1} = \mathrm{OPEN} \\ x_t, & d_{t+1} = \mathrm{HOLD} \\ \bot, & d_{t+1} = \mathrm{KILL} \end{cases} && \text{(State commitment)} \\
+x_{t+1} &= \begin{cases} \tilde{x}_{t+1}, & d_{t+1} = \mathrm{OPEN} \\ x_t, & d_{t+1} \in \{\mathrm{HOLD}, \mathrm{TRAP}\} \\ \bot, & d_{t+1} = \mathrm{KILL} \end{cases} && \text{(Permitted actuation)} \\
 \mathcal{W}_{t+1} &= \mathcal{W}_t \circ \mathrm{record}(x'_{t+1}, \tilde{x}_{t+1}, d_{t+1}, m_t) && \text{(Witness anchoring)}
 \end{aligned}$$
 
@@ -183,7 +185,7 @@ x_{t+1} &= \begin{cases} \tilde{x}_{t+1}, & d_{t+1} = \mathrm{OPEN} \\ x_t, & d_
 
 ## X. The Foundational Invariants
 
-Quantum mechanics provided the formal grammar of physical possibility. Realization grammar establishes the boundary condition of authorized consequence.
+Quantum mechanics provided the formal grammar of physical possibility. Realization grammar establishes the boundary condition of authorized consequence without claiming authority over external reality itself.
 
 * A wavefunction is not yet a world.
 * An amplitude is not yet an event.
@@ -194,3 +196,29 @@ $$\boxed{\mathbf{The\;quantum\;state\;proposes.\;The\;measurement\;gate\;commits
 $$\boxed{\mathbf{Kvantetilstanden\;foresl\mathring{a}r.\;M\mathring{a}leporten\;forplikter.\;Witness\;husker.}}$$
 
 $$\boxed{\mathbf{Superposisjon\;er\;ikke\;uklarhet.\;Det\;er\;kandidatrom\;f\o{}r\;konsekvens.}}$$
+
+---
+
+## XI. Evidential Verb Suffixes, Whistle-Phase Span, and Flat 3-Tick Grammar (`v0.2`)
+
+Ordinary prose and naive state machines use the same bare verb (`is` or `=`) for an unmeasured superposition, an inferred multi-step trace, and a witnessed detector click. That collapse invites premature actuation. Quantum Grammar `v0.2` separates those three epistemic strata inside the grammar itself.
+
+### 1. Mandatory Evidential Suffixes ($\Sigma_{\mathrm{evid}}$)
+
+Every transition clause must terminate in one explicit evidential suffix from $\Sigma_{\mathrm{evid}} = \{\texttt{-CAND}, \texttt{-TRACE}, \texttt{-DIRECT}\}$:
+
+* **`-CAND` (Candidate / `HOLD 0x3C`, `0 mV`, $\Delta Q = 0$):** Marks an unrealized proposal in the reversible workspace. Attempting a direct `-CAND -> OPEN` commit triggers **`KILL (0x00)`**.
+* **`-TRACE` (Backward Curvature Trace / `HOLD 0x3C`, `0 mV`):** Evaluates causal backward memory over three strictly monotonic integer ticks $(q_{k-2}, q_{k-1}, q_k)$ via exact second difference $\lvert q_k - 2q_{k-1} + q_{k-2} \rvert$ and integer relative whistle-phase span $\Delta\phi = \lvert \phi_a - \phi_b \rvert$ without `4D` derivatives or acausal `t+1` reads.
+* **`-DIRECT` (Paid Witnessed Click / `OPEN 0xA5`):** Authorized if and only if $x \in K$, at least `2` clock cycles (`3` frames) have cleared startup `HOLD`, and a fresh independent Witness ($W^2$) is attached. Claiming `-DIRECT` without a valid Witness isolates the channel in **`TRAP (0x5A)`**.
+
+### 2. Flat Paratactic Syntax (`depth <= 1`)
+
+To prevent unbounded recursive tree growth before admissibility checks, clauses are strictly flat (`nesting depth <= 1`). Any nested subclause (`depth > 1`) or missing evidential suffix is rejected fail-closed with **`KILL (0x00)`**. Executable `0-float` verifier: [`L2_GATE/verify_quantum_evidential_grammar_gate.py`](../L2_GATE/verify_quantum_evidential_grammar_gate.py).
+
+### 3. Non-Borrowing Boundary (`INSPIRED_BY != IMPLEMENTS != PROVES`)
+
+| Domain Mechanism | Executable Gate (`L1`, `0 float`) | Linguistic Inspiration (`INSPIRED_BY`) | Held Back (`HOLD`, `!= PROVES`) |
+| --- | --- | --- | --- |
+| **Mandatory Witness Suffix** | Rejects bare state claims and routes `-CAND`, `-TRACE`, and `-DIRECT` separately | Morphological evidentiality in Pirahã (Everett, `2005`) | Natural-language typology proves no physical quantum interpretation |
+| **Relative Whistle-Phase Span** | Exact integer span $\lvert\phi_a - \phi_b\rvert \le \Delta\phi_{\max}$ with `0` floats | Relational pitch/contour transmission without discrete number lists | Relative integer phase spans do not modify the Born rule |
+| **Flat 3-Tick Clause Bound** | Rejects `depth > 1` nesting (`KILL`) and bounds trace to `3` ticks | Paratactic single-clause chaining (`depth <= 1`) | Bounded syntactic depth implies no complexity-theoretic separation |
